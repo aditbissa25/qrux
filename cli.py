@@ -23,7 +23,7 @@ sys.path.insert(0, ROOT)
 
 from qrux_nlp.classifier import LABELS  # noqa: E402
 
-USE_COLOR = sys.stdout.isatty() and os.environ.get("NO_COLOR") is None
+USE_COLOR = (sys.stdout.isatty() or os.environ.get("FORCE_COLOR") == "1") and os.environ.get("NO_COLOR") is None
 LCOL = {"definition": "38;5;75", "explanation": "38;5;78", "comparison": "38;5;215", "application": "38;5;177"}
 W = min(shutil.get_terminal_size((100, 30)).columns, 110)
 
