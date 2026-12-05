@@ -132,12 +132,14 @@ def audit_paper(engine, raw, target_mix=None):
                            "message": "Q%s is ambiguous between %s (%.0f%%) and %s (%.0f%%); margin %.2f < %.2f"
                                       % (num, order[0], 100 * p["probs"][order[0]], order[1],
                                          100 * p["probs"][order[1]], p["margin"], engine.margin_threshold)})
-        ncont = len(content_tokens(a["tokens"]))
-        if ncont <= VAGUE_MAX_CONTENT:
+        instr = engine.instruction_words
+        has_task = any(t["text"].lower() in instr or t["xpos"] in ("WP", "WDT", "WRB") for t in a["tokens"])
+        ncont = len([t for t in content_tokens(a["tokens"]) if t["text"].lower() not in instr])
+        if ncont <= VAGUE_MAX_CONTENT and not has_task:
             issues.append({"index": k, "type": "vague",
-                           "message": "Q%s is very short (%d content word%s); it may be too vague"
+                           "message": "Q%s is very short (%d content word%s) and states no task; it may be too vague"
                                       % (num, ncont, "" if ncont == 1 else "s")})
-        if not any(t["upos"] in ("VERB", "AUX") for t in a["tokens"]):
+        if not has_task and not any(t["upos"] in ("VERB", "AUX") for t in a["tokens"]):
             issues.append({"index": k, "type": "missing_verb",
                            "message": "Q%s has no verb; state the task explicitly (e.g. define / explain / compare)" % num})
     issues.sort(key=lambda x: (x["index"], x["type"]))

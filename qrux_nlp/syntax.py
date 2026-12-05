@@ -177,6 +177,10 @@ def extract_concepts(tokens, chunks, generic_nouns, max_concepts=6, instruction_
         text = concept_text(tokens, c, instruction_words)
         if not text or not any(ch.isalpha() for ch in text) or text in instruction_words:
             continue
+        # quantities ("3 times", "10 kg") are data of the question, not concepts
+        if any(tokens[k]["upos"] == "NUM" or any(ch.isdigit() for ch in tokens[k]["text"])
+               for k in range(c["start"], c["end"])):
+            continue
         lem = (h["lemma"] or "").lower()
         mods = [tokens[k] for k in range(c["start"], c["end"])
                 if k != c["head"] and tokens[k]["upos"] in ("NOUN", "PROPN", "ADJ", "NUM", "VERB", "X")]
