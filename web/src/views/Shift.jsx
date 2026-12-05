@@ -132,7 +132,8 @@ export default function Shift() {
         <p className="small muted shift-slots">
           Concepts kept from your question:{' '}
           {['C1', 'C2'].filter((k) => res.slots[k]).map((k) => <mark key={k} className="concept">{res.slots[k]}</mark>)}
-          {res.partner_source === 'corpus co-occurrence' && <span className="tiny faint"> (second concept: its most frequent comparison partner in the corpus)</span>}
+          {res.partner_source === 'corpus comparison pairs' && <span className="tiny faint"> (second concept: the one it is most often compared with in the training corpus)</span>}
+          {res.partner_source === 'placeholder' && <span className="tiny faint"> (no comparison partner in the corpus: replace “a related concept” with your own)</span>}
           {res.domain && <span> · subject detected: <strong>{res.domain.name}</strong></span>}
         </p>
       )}

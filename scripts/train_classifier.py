@@ -224,16 +224,31 @@ def verify_templates(eng, templates):
     return out
 
 
-def mine_cooc(items, concepts_list, labels=("comparison",), top=8):
+def coordinated_pairs(pre, gset):
+    """Concept pairs joined by coordination in the dependency parse (X and/or Y): the chunk
+    headed by Y is a `conj` dependent of the head of X's chunk."""
+    from qrux_nlp.syntax import concept_text
+    toks = pre["tokens"]
+    by_head = {c["head"]: concept_text(toks, c) for c in pre["chunks"]}
+    out = []
+    for h, text in by_head.items():
+        t = toks[h]
+        if (t["deprel"] or "").split(":")[0] == "conj" and t["head"] in by_head:
+            a_, b_ = by_head[t["head"]], text
+            if a_ and b_ and a_ != b_ and not any(ch.isdigit() for ch in a_ + b_) \
+                    and a_ not in gset and b_ not in gset:
+                out.append((a_, b_))
+    return out
+
+
+def mine_cooc(items, pres, gset, top=8):
     pair = collections.defaultdict(collections.Counter)
-    for it, cs in zip(items, concepts_list):
-        if it["label"] not in labels:
+    for it, pre in zip(items, pres):
+        if it["label"] != "comparison":
             continue
-        cs = cs[:3]
-        for a in cs:
-            for b in cs:
-                if a != b:
-                    pair[a][b] += 1
+        for a_, b_ in coordinated_pairs(pre, gset):
+            pair[a_][b_] += 1
+            pair[b_][a_] += 1
     cooc = {a: [[b, c] for b, c in sorted(cnt.items(), key=lambda x: (-x[1], x[0]))[:top]] for a, cnt in sorted(pair.items())}
     head = collections.defaultdict(collections.Counter)
     for a, cnt in pair.items():
@@ -241,6 +256,18 @@ def mine_cooc(items, concepts_list, labels=("comparison",), top=8):
             head[a.split(" ")[-1]][b] += c
     cooc_head = {h: [[b, c] for b, c in sorted(cnt.items(), key=lambda x: (-x[1], x[0]))[:top]] for h, cnt in sorted(head.items())}
     return cooc, cooc_head
+
+
+def surface_case(items, concepts_list):
+    """Most frequent original spelling of each (lower-cased) concept: tcp -> TCP."""
+    seen = collections.defaultdict(collections.Counter)
+    for it, cs in zip(items, concepts_list):
+        low = it["text"].lower()
+        for c in cs:
+            k = low.find(c)
+            if k >= 0:
+                seen[c][it["text"][k:k + len(c)]] += 1
+    return {c: cnt.most_common(1)[0][0] for c, cnt in seen.items()}
 
 
 def mine_related(concepts_list, top=8):
@@ -432,8 +459,12 @@ def main():
     eng_v = Engine(MODELS)
     eng_v.generic_nouns = gset
     templates = verify_templates(eng_v, templates)
-    cooc, cooc_head = mine_cooc(items, concepts)
+    cooc, cooc_head = mine_cooc(items, pres, gset)
     related = mine_related(concepts)
+    case_of = surface_case(items, concepts)
+    def recase(table):
+        return {k: [[case_of.get(o, o), n] for o, n in v] for k, v in table.items()}
+    cooc, cooc_head, related = recase(cooc), recase(cooc_head), recase(related)
     aspects = mine_aspects(items)
     tpl_json = {
         "meta": {"created": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "source": "data/train.jsonl + data/annotation_guidelines.md",

@@ -43,19 +43,20 @@ def detect_domain(engine, tokens):
     return {"subject": best, "name": subjects[best]["name"], "score": best_score}
 
 
-def partner_for(engine, concept, exclude):
-    """Most frequent comparison partner of `concept` in the training corpus."""
-    cooc = engine.templates.get("cooc", {})
-    heads = engine.templates.get("cooc_head", {})
-    cands = cooc.get(concept)
-    if not cands:
-        words = concept.split(" ")
-        cands = heads.get(words[-1]) if words else None
-    if not cands:
-        return None
-    for other, _count in cands:
-        if other.lower() != concept and other.lower() not in exclude:
-            return other
+PLACEHOLDER = "a related concept"
+
+
+def partner_for(engine, concept, exclude, domain=None):
+    """Second concept for a comparison, only when the training corpus attests the pairing:
+    the concept most often compared with this one, else with its head word.  Returns None
+    otherwise (the caller then leaves a placeholder for the teacher to fill in)."""
+    t = engine.templates
+    words = concept.split(" ")
+    for cands in (t.get("cooc", {}).get(concept), t.get("cooc_head", {}).get(words[-1]) if words else None):
+        for other, _count in cands or []:
+            o = other.lower()
+            if o != concept and o not in exclude and concept not in o and o not in concept:
+                return other
     return None
 
 
@@ -76,10 +77,12 @@ def transform(engine, text, target, max_candidates=12):
     c1 = surface_form(text, concepts[0]) if concepts else None
     c2 = surface_form(text, concepts[1]) if len(concepts) > 1 else None
     partner_source = "question" if c2 else None
-    if target == "comparison" and c1 and not c2:
-        c2 = partner_for(engine, concepts[0], set(concepts))
-        partner_source = "corpus co-occurrence" if c2 else None
     domain = detect_domain(engine, src["tokens"])
+    if target == "comparison" and c1 and not c2:
+        c2 = partner_for(engine, concepts[0], set(concepts), domain)
+        partner_source = "corpus comparison pairs" if c2 else "placeholder"
+        if c2 is None:
+            c2 = PLACEHOLDER
     slots = {}
     if c1:
         slots["C1"] = c1

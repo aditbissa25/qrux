@@ -54,11 +54,11 @@ def blueprint(engine, text):
     concepts = list(a["concepts"])
     c1 = surface_form(text, concepts[0]) if concepts else "the concept"
     c2 = surface_form(text, concepts[1]) if len(concepts) > 1 else None
+    domain = detect_domain(engine, a["tokens"])
     if label == "comparison" and c2 is None and concepts:
-        c2 = partner_for(engine, concepts[0], set(concepts))
+        c2 = partner_for(engine, concepts[0], set(concepts), domain)
     if c2 is None:
         c2 = "the alternative"
-    domain = detect_domain(engine, a["tokens"])
     slots = {"C1": c1, "C2": c2, "DOMAIN": domain["name"] if domain else "the subject"}
     spec = engine.templates.get("blueprints", {}).get(label, [])
     sections = []
