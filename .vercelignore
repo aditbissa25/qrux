@@ -1,0 +1,6 @@
+data/ud
+logs
+report
+**/__pycache__
+web/node_modules
+web/dist
