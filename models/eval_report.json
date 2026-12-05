@@ -1,0 +1,1499 @@
+{
+ "meta": {
+  "created": "2026-12-05T16:05:54+0530",
+  "test_file": "data/test.jsonl",
+  "n_test": 440,
+  "n_train": 1428,
+  "seconds": 25.8,
+  "C": 10.0
+ },
+ "test": {
+  "accuracy": 0.936364,
+  "macro_f1": 0.936427,
+  "n": 440,
+  "confusion": [
+   [
+    105,
+    1,
+    0,
+    4
+   ],
+   [
+    3,
+    104,
+    2,
+    1
+   ],
+   [
+    4,
+    2,
+    102,
+    2
+   ],
+   [
+    4,
+    3,
+    2,
+    101
+   ]
+  ],
+  "per_class": {
+   "definition": {
+    "precision": 0.905172,
+    "recall": 0.954545,
+    "f1": 0.929204,
+    "support": 110
+   },
+   "explanation": {
+    "precision": 0.945455,
+    "recall": 0.945455,
+    "f1": 0.945455,
+    "support": 110
+   },
+   "comparison": {
+    "precision": 0.962264,
+    "recall": 0.927273,
+    "f1": 0.944444,
+    "support": 110
+   },
+   "application": {
+    "precision": 0.935185,
+    "recall": 0.918182,
+    "f1": 0.926606,
+    "support": 110
+   }
+  }
+ },
+ "challenge": {
+  "accuracy": 0.857143,
+  "macro_f1": 0.856003,
+  "n": 112,
+  "confusion": [
+   [
+    26,
+    1,
+    0,
+    1
+   ],
+   [
+    2,
+    24,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    25,
+    2
+   ],
+   [
+    2,
+    3,
+    1,
+    21
+   ]
+  ],
+  "per_class": {
+   "definition": {
+    "precision": 0.83871,
+    "recall": 0.928571,
+    "f1": 0.881356,
+    "support": 28
+   },
+   "explanation": {
+    "precision": 0.827586,
+    "recall": 0.857143,
+    "f1": 0.842105,
+    "support": 28
+   },
+   "comparison": {
+    "precision": 0.925926,
+    "recall": 0.862069,
+    "f1": 0.892857,
+    "support": 29
+   },
+   "application": {
+    "precision": 0.84,
+    "recall": 0.777778,
+    "f1": 0.807692,
+    "support": 27
+   }
+  }
+ },
+ "by_difficulty": {
+  "easy": {
+   "accuracy": 0.994845,
+   "n": 194
+  },
+  "hard": {
+   "accuracy": 0.859813,
+   "n": 107
+  },
+  "medium": {
+   "accuracy": 0.913669,
+   "n": 139
+  }
+ },
+ "by_form": {
+  "compound": {
+   "accuracy": 0.9375,
+   "n": 32
+  },
+  "how-question": {
+   "accuracy": 0.962264,
+   "n": 53
+  },
+  "imperative": {
+   "accuracy": 0.964497,
+   "n": 169
+  },
+  "scenario": {
+   "accuracy": 0.823529,
+   "n": 34
+  },
+  "wh-question": {
+   "accuracy": 0.938931,
+   "n": 131
+  },
+  "yes-no": {
+   "accuracy": 0.809524,
+   "n": 21
+  }
+ },
+ "by_subject": {
+  "Agriculture": {
+   "accuracy": 0.909091,
+   "n": 22
+  },
+  "Architecture": {
+   "accuracy": 1.0,
+   "n": 17
+  },
+  "Astronomy": {
+   "accuracy": 1.0,
+   "n": 19
+  },
+  "Compiler Design": {
+   "accuracy": 0.888889,
+   "n": 18
+  },
+  "Computer Graphics": {
+   "accuracy": 1.0,
+   "n": 17
+  },
+  "Data Visualization": {
+   "accuracy": 0.866667,
+   "n": 15
+  },
+  "Discrete Mathematics": {
+   "accuracy": 0.875,
+   "n": 16
+  },
+  "Economics": {
+   "accuracy": 0.5,
+   "n": 2
+  },
+  "Finance": {
+   "accuracy": 0.9375,
+   "n": 16
+  },
+  "Genetics": {
+   "accuracy": 0.882353,
+   "n": 17
+  },
+  "Indian Geography": {
+   "accuracy": 0.9375,
+   "n": 16
+  },
+  "Information Retrieval": {
+   "accuracy": 1.0,
+   "n": 18
+  },
+  "Internet of Things": {
+   "accuracy": 0.944444,
+   "n": 18
+  },
+  "Law": {
+   "accuracy": 0.875,
+   "n": 16
+  },
+  "Law/Constitution": {
+   "accuracy": 0.5,
+   "n": 2
+  },
+  "Marketing": {
+   "accuracy": 1.0,
+   "n": 18
+  },
+  "Medicine": {
+   "accuracy": 1.0,
+   "n": 6
+  },
+  "Medicine/Physiology": {
+   "accuracy": 1.0,
+   "n": 2
+  },
+  "Music Theory": {
+   "accuracy": 0.9375,
+   "n": 16
+  },
+  "Nutrition": {
+   "accuracy": 0.888889,
+   "n": 18
+  },
+  "Organic Chemistry": {
+   "accuracy": 0.933333,
+   "n": 15
+  },
+  "Philosophy": {
+   "accuracy": 0.882353,
+   "n": 17
+  },
+  "Physiology": {
+   "accuracy": 1.0,
+   "n": 17
+  },
+  "Psychology": {
+   "accuracy": 0.888889,
+   "n": 18
+  },
+  "Robotics": {
+   "accuracy": 1.0,
+   "n": 17
+  },
+  "Sociology": {
+   "accuracy": 1.0,
+   "n": 17
+  },
+  "Sports Science": {
+   "accuracy": 0.833333,
+   "n": 18
+  },
+  "Thermodynamics": {
+   "accuracy": 1.0,
+   "n": 16
+  },
+  "World History": {
+   "accuracy": 1.0,
+   "n": 16
+  }
+ },
+ "calibration": {
+  "threshold": 0.8,
+  "flagged": 41,
+  "flagged_accuracy": 0.585366,
+  "confident": 399,
+  "confident_accuracy": 0.972431
+ },
+ "cfg": {
+  "coverage": 0.840909,
+  "covered": 370,
+  "precision": 0.959459,
+  "accuracy_cfg_else_majority": 0.822727,
+  "ml_cfg_agreement": 0.986486,
+  "rules": 137,
+  "nonterminals": 29,
+  "train_coverage": 0.891457,
+  "train_precision": 0.991359
+ },
+ "baselines": {
+  "majority class": {
+   "accuracy": 0.25,
+   "macro_f1": 0.1,
+   "n": 440,
+   "confusion": [
+    [
+     0,
+     110,
+     0,
+     0
+    ],
+    [
+     0,
+     110,
+     0,
+     0
+    ],
+    [
+     0,
+     110,
+     0,
+     0
+    ],
+    [
+     0,
+     110,
+     0,
+     0
+    ]
+   ],
+   "per_class": {
+    "definition": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 110
+    },
+    "explanation": {
+     "precision": 0.25,
+     "recall": 1.0,
+     "f1": 0.4,
+     "support": 110
+    },
+    "comparison": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 110
+    },
+    "application": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 110
+    }
+   }
+  },
+  "first-word keyword rules": {
+   "accuracy": 0.522727,
+   "macro_f1": 0.497916,
+   "n": 440,
+   "confusion": [
+    [
+     97,
+     13,
+     0,
+     0
+    ],
+    [
+     37,
+     73,
+     0,
+     0
+    ],
+    [
+     49,
+     24,
+     37,
+     0
+    ],
+    [
+     62,
+     25,
+     0,
+     23
+    ]
+   ],
+   "per_class": {
+    "definition": {
+     "precision": 0.395918,
+     "recall": 0.881818,
+     "f1": 0.546479,
+     "support": 110
+    },
+    "explanation": {
+     "precision": 0.540741,
+     "recall": 0.663636,
+     "f1": 0.595918,
+     "support": 110
+    },
+    "comparison": {
+     "precision": 1.0,
+     "recall": 0.336364,
+     "f1": 0.503401,
+     "support": 110
+    },
+    "application": {
+     "precision": 1.0,
+     "recall": 0.209091,
+     "f1": 0.345865,
+     "support": 110
+    }
+   }
+  },
+  "CFG frames only (else majority)": {
+   "accuracy": 0.822727,
+   "macro_f1": 0.8301,
+   "n": 440,
+   "confusion": [
+    [
+     80,
+     28,
+     0,
+     2
+    ],
+    [
+     0,
+     109,
+     1,
+     0
+    ],
+    [
+     0,
+     22,
+     88,
+     0
+    ],
+    [
+     5,
+     19,
+     1,
+     85
+    ]
+   ],
+   "per_class": {
+    "definition": {
+     "precision": 0.941176,
+     "recall": 0.727273,
+     "f1": 0.820513,
+     "support": 110
+    },
+    "explanation": {
+     "precision": 0.61236,
+     "recall": 0.990909,
+     "f1": 0.756944,
+     "support": 110
+    },
+    "comparison": {
+     "precision": 0.977778,
+     "recall": 0.8,
+     "f1": 0.88,
+     "support": 110
+    },
+    "application": {
+     "precision": 0.977011,
+     "recall": 0.772727,
+     "f1": 0.862944,
+     "support": 110
+    }
+   }
+  },
+  "TF-IDF + Naive Bayes": {
+   "accuracy": 0.877273,
+   "macro_f1": 0.87846,
+   "n": 440,
+   "confusion": [
+    [
+     94,
+     11,
+     3,
+     2
+    ],
+    [
+     1,
+     98,
+     2,
+     9
+    ],
+    [
+     2,
+     9,
+     94,
+     5
+    ],
+    [
+     1,
+     7,
+     2,
+     100
+    ]
+   ],
+   "per_class": {
+    "definition": {
+     "precision": 0.959184,
+     "recall": 0.854545,
+     "f1": 0.903846,
+     "support": 110
+    },
+    "explanation": {
+     "precision": 0.784,
+     "recall": 0.890909,
+     "f1": 0.834043,
+     "support": 110
+    },
+    "comparison": {
+     "precision": 0.930693,
+     "recall": 0.854545,
+     "f1": 0.890995,
+     "support": 110
+    },
+    "application": {
+     "precision": 0.862069,
+     "recall": 0.909091,
+     "f1": 0.884956,
+     "support": 110
+    }
+   }
+  },
+  "TF-IDF + logistic regression": {
+   "accuracy": 0.895455,
+   "macro_f1": 0.896036,
+   "n": 440,
+   "confusion": [
+    [
+     100,
+     3,
+     0,
+     7
+    ],
+    [
+     2,
+     99,
+     2,
+     7
+    ],
+    [
+     3,
+     4,
+     98,
+     5
+    ],
+    [
+     7,
+     5,
+     1,
+     97
+    ]
+   ],
+   "per_class": {
+    "definition": {
+     "precision": 0.892857,
+     "recall": 0.909091,
+     "f1": 0.900901,
+     "support": 110
+    },
+    "explanation": {
+     "precision": 0.891892,
+     "recall": 0.9,
+     "f1": 0.895928,
+     "support": 110
+    },
+    "comparison": {
+     "precision": 0.970297,
+     "recall": 0.890909,
+     "f1": 0.92891,
+     "support": 110
+    },
+    "application": {
+     "precision": 0.836207,
+     "recall": 0.881818,
+     "f1": 0.858407,
+     "support": 110
+    }
+   }
+  },
+  "Qrux (full model)": {
+   "accuracy": 0.936364,
+   "macro_f1": 0.936427,
+   "n": 440,
+   "confusion": [
+    [
+     105,
+     1,
+     0,
+     4
+    ],
+    [
+     3,
+     104,
+     2,
+     1
+    ],
+    [
+     4,
+     2,
+     102,
+     2
+    ],
+    [
+     4,
+     3,
+     2,
+     101
+    ]
+   ],
+   "per_class": {
+    "definition": {
+     "precision": 0.905172,
+     "recall": 0.954545,
+     "f1": 0.929204,
+     "support": 110
+    },
+    "explanation": {
+     "precision": 0.945455,
+     "recall": 0.945455,
+     "f1": 0.945455,
+     "support": 110
+    },
+    "comparison": {
+     "precision": 0.962264,
+     "recall": 0.927273,
+     "f1": 0.944444,
+     "support": 110
+    },
+    "application": {
+     "precision": 0.935185,
+     "recall": 0.918182,
+     "f1": 0.926606,
+     "support": 110
+    }
+   }
+  }
+ },
+ "ablation": [
+  {
+   "groups": [
+    "bow"
+   ],
+   "name": "bow",
+   "accuracy": 0.909091,
+   "macro_f1": 0.909135,
+   "features": 3038
+  },
+  {
+   "groups": [
+    "bow",
+    "lemma"
+   ],
+   "name": "bow + lemma",
+   "accuracy": 0.927273,
+   "macro_f1": 0.927424,
+   "features": 5249
+  },
+  {
+   "groups": [
+    "bow",
+    "lemma",
+    "pos"
+   ],
+   "name": "bow + lemma + pos",
+   "accuracy": 0.920455,
+   "macro_f1": 0.920679,
+   "features": 5756
+  },
+  {
+   "groups": [
+    "bow",
+    "lemma",
+    "pos",
+    "dep"
+   ],
+   "name": "bow + lemma + pos + dep",
+   "accuracy": 0.927273,
+   "macro_f1": 0.927545,
+   "features": 6688
+  },
+  {
+   "groups": [
+    "bow",
+    "lemma",
+    "pos",
+    "dep",
+    "cfg"
+   ],
+   "name": "bow + lemma + pos + dep + cfg",
+   "accuracy": 0.940909,
+   "macro_f1": 0.941122,
+   "features": 6695
+  },
+  {
+   "groups": [
+    "bow",
+    "lemma",
+    "pos",
+    "dep",
+    "cfg",
+    "cue"
+   ],
+   "name": "bow + lemma + pos + dep + cfg + cue",
+   "accuracy": 0.936364,
+   "macro_f1": 0.936427,
+   "features": 6715
+  }
+ ],
+ "leave_one_out": [
+  {
+   "dropped": "bow",
+   "accuracy": 0.938636,
+   "macro_f1": 0.938693,
+   "features": 3677
+  },
+  {
+   "dropped": "lemma",
+   "accuracy": 0.940909,
+   "macro_f1": 0.94094,
+   "features": 4504
+  },
+  {
+   "dropped": "pos",
+   "accuracy": 0.934091,
+   "macro_f1": 0.93411,
+   "features": 6208
+  },
+  {
+   "dropped": "dep",
+   "accuracy": 0.945455,
+   "macro_f1": 0.945546,
+   "features": 5783
+  },
+  {
+   "dropped": "cfg",
+   "accuracy": 0.918182,
+   "macro_f1": 0.918437,
+   "features": 6708
+  },
+  {
+   "dropped": "cue",
+   "accuracy": 0.940909,
+   "macro_f1": 0.941122,
+   "features": 6695
+  }
+ ],
+ "learning_curve": [
+  {
+   "fraction": 0.1,
+   "n_train": 144,
+   "accuracy": 0.927273,
+   "macro_f1": 0.92745
+  },
+  {
+   "fraction": 0.2,
+   "n_train": 285,
+   "accuracy": 0.938636,
+   "macro_f1": 0.938703
+  },
+  {
+   "fraction": 0.3,
+   "n_train": 428,
+   "accuracy": 0.936364,
+   "macro_f1": 0.936375
+  },
+  {
+   "fraction": 0.5,
+   "n_train": 714,
+   "accuracy": 0.936364,
+   "macro_f1": 0.936317
+  },
+  {
+   "fraction": 0.7,
+   "n_train": 999,
+   "accuracy": 0.934091,
+   "macro_f1": 0.934113
+  },
+  {
+   "fraction": 1.0,
+   "n_train": 1428,
+   "accuracy": 0.936364,
+   "macro_f1": 0.936427
+  }
+ ],
+ "top_features": {
+  "definition": [
+   [
+    "cfg=definition",
+    2.374387
+   ],
+   [
+    "len=s",
+    0.725779
+   ],
+   [
+    "cue_first=definition",
+    0.705314
+   ],
+   [
+    "cue_z=definition",
+    0.674978
+   ],
+   [
+    "cue_v=definition",
+    0.64705
+   ],
+   [
+    "cue_n=definition",
+    0.575963
+   ],
+   [
+    "w=term",
+    0.517491
+   ],
+   [
+    "cue_root=definition",
+    0.51065
+   ],
+   [
+    "l=term",
+    0.453331
+   ],
+   [
+    "w2=the_term",
+    0.446223
+   ],
+   [
+    "l=define",
+    0.372029
+   ],
+   [
+    "w2=is_a",
+    0.359026
+   ],
+   [
+    "len=xs",
+    0.3522
+   ],
+   [
+    "l2=explain_term",
+    0.347794
+   ],
+   [
+    "l=what",
+    0.339123
+   ]
+  ],
+  "explanation": [
+   [
+    "cfg=explanation",
+    3.349842
+   ],
+   [
+    "w=explain",
+    0.756225
+   ],
+   [
+    "l=explain",
+    0.756225
+   ],
+   [
+    "cue_v=explanation",
+    0.598047
+   ],
+   [
+    "cue_first=explanation",
+    0.57842
+   ],
+   [
+    "cue_n=explanation",
+    0.521716
+   ],
+   [
+    "wh=why",
+    0.506606
+   ],
+   [
+    "l=why",
+    0.486779
+   ],
+   [
+    "w=why",
+    0.486779
+   ],
+   [
+    "p2=._NNP",
+    0.484065
+   ],
+   [
+    "cue_z=explanation",
+    0.431162
+   ],
+   [
+    "len=m",
+    0.388255
+   ],
+   [
+    "rd=aux:do",
+    0.383453
+   ],
+   [
+    "w2=of_the",
+    0.381319
+   ],
+   [
+    "l=do",
+    0.379994
+   ]
+  ],
+  "comparison": [
+   [
+    "cfg=comparison",
+    2.271528
+   ],
+   [
+    "cue_z=comparison",
+    0.947398
+   ],
+   [
+    "cue_n=comparison",
+    0.941264
+   ],
+   [
+    "cue_v=comparison",
+    0.877902
+   ],
+   [
+    "w=than",
+    0.725135
+   ],
+   [
+    "prep=than",
+    0.687308
+   ],
+   [
+    "p2=JJ_IN",
+    0.590231
+   ],
+   [
+    "l=differ",
+    0.575795
+   ],
+   [
+    "coord_obj",
+    0.575705
+   ],
+   [
+    "cue_first=comparison",
+    0.567765
+   ],
+   [
+    "w=between",
+    0.552473
+   ],
+   [
+    "cue_root=comparison",
+    0.549009
+   ],
+   [
+    "coord_np",
+    0.499474
+   ],
+   [
+    "prep=between",
+    0.493138
+   ],
+   [
+    "prep=from",
+    0.481845
+   ]
+  ],
+  "application": [
+   [
+    "cfg=application",
+    2.336677
+   ],
+   [
+    "cue_v=application",
+    0.858025
+   ],
+   [
+    "len=l",
+    0.733673
+   ],
+   [
+    "l=<num>",
+    0.675475
+   ],
+   [
+    "w=<num>",
+    0.675475
+   ],
+   [
+    "cue_z=application",
+    0.432021
+   ],
+   [
+    "p2=VB_DT",
+    0.426277
+   ],
+   [
+    "num",
+    0.39912
+   ],
+   [
+    "w=to",
+    0.383226
+   ],
+   [
+    "p2=IN_DT",
+    0.377422
+   ],
+   [
+    "num_n=3+",
+    0.370546
+   ],
+   [
+    "cue_root=application",
+    0.366053
+   ],
+   [
+    "p2=DT_NN",
+    0.361616
+   ],
+   [
+    "p2=NN_:",
+    0.328559
+   ],
+   [
+    "p2=<s>_VB",
+    0.310034
+   ]
+  ]
+ },
+ "errors": [
+  {
+   "id": "te-0010",
+   "text": "While reading the business page, Anu sees that the RBI has changed the 'repo rate'. What is the repo rate?",
+   "gold": "definition",
+   "pred": "application",
+   "difficulty": "hard",
+   "form": "scenario",
+   "challenge": true,
+   "probs": {
+    "definition": 0.351927,
+    "explanation": 0.146576,
+    "comparison": 0.010724,
+    "application": 0.490772
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0011",
+   "text": "What makes the Sundarbans suitable for mangrove forests?",
+   "gold": "explanation",
+   "pred": "definition",
+   "difficulty": "hard",
+   "form": "wh-question",
+   "challenge": true,
+   "probs": {
+    "definition": 0.8991,
+    "explanation": 0.03676,
+    "comparison": 0.02437,
+    "application": 0.03977
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0015",
+   "text": "Your gym trainer says you can use either free weights or machines for strength training. Weigh up the advantages of each.",
+   "gold": "comparison",
+   "pred": "application",
+   "difficulty": "hard",
+   "form": "scenario",
+   "challenge": true,
+   "probs": {
+    "definition": 0.004688,
+    "explanation": 0.054512,
+    "comparison": 0.348581,
+    "application": 0.592219
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0020",
+   "text": "What separates a priori knowledge from a posteriori knowledge?",
+   "gold": "comparison",
+   "pred": "definition",
+   "difficulty": "hard",
+   "form": "wh-question",
+   "challenge": true,
+   "probs": {
+    "definition": 0.358159,
+    "explanation": 0.230972,
+    "comparison": 0.213342,
+    "application": 0.197527
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0028",
+   "text": "Define a regular expression for identifiers that begin with a letter followed by any number of letters or digits.",
+   "gold": "application",
+   "pred": "definition",
+   "difficulty": "hard",
+   "form": "imperative",
+   "challenge": true,
+   "probs": {
+    "definition": 0.981867,
+    "explanation": 0.000119,
+    "comparison": 0.000597,
+    "application": 0.017417
+   },
+   "cfg": "definition"
+  },
+  {
+   "id": "te-0033",
+   "text": "What is the truth value of (p \u2192 q) \u2227 \u00acq when p is true and q is false?",
+   "gold": "application",
+   "pred": "definition",
+   "difficulty": "hard",
+   "form": "wh-question",
+   "challenge": true,
+   "probs": {
+    "definition": 0.968158,
+    "explanation": 0.001961,
+    "comparison": 0.000493,
+    "application": 0.029388
+   },
+   "cfg": "definition"
+  },
+  {
+   "id": "te-0060",
+   "text": "A colour-blind man marries a woman who is a carrier. What is the probability that their son will be colour-blind?",
+   "gold": "application",
+   "pred": "definition",
+   "difficulty": "medium",
+   "form": "scenario",
+   "challenge": false,
+   "probs": {
+    "definition": 0.92656,
+    "explanation": 0.001325,
+    "comparison": 0.000368,
+    "application": 0.071747
+   },
+   "cfg": "definition"
+  },
+  {
+   "id": "te-0081",
+   "text": "A self-driving car must choose between hitting one pedestrian or swerving into five. How would a utilitarian resolve this?",
+   "gold": "application",
+   "pred": "comparison",
+   "difficulty": "medium",
+   "form": "scenario",
+   "challenge": false,
+   "probs": {
+    "definition": 0.000106,
+    "explanation": 0.000236,
+    "comparison": 0.98257,
+    "application": 0.017088
+   },
+   "cfg": "comparison"
+  },
+  {
+   "id": "te-0112",
+   "text": "What makes iodine so important in our diet?",
+   "gold": "explanation",
+   "pred": "definition",
+   "difficulty": "hard",
+   "form": "wh-question",
+   "challenge": true,
+   "probs": {
+    "definition": 0.782048,
+    "explanation": 0.174646,
+    "comparison": 0.010438,
+    "application": 0.032867
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0123",
+   "text": "Explain the concept of opportunity cost in one sentence.",
+   "gold": "definition",
+   "pred": "explanation",
+   "difficulty": "hard",
+   "form": "imperative",
+   "challenge": true,
+   "probs": {
+    "definition": 0.001161,
+    "explanation": 0.998181,
+    "comparison": 0.000216,
+    "application": 0.000442
+   },
+   "cfg": "explanation"
+  },
+  {
+   "id": "te-0146",
+   "text": "Jot down a one-line meaning of 'quorum' in a legislative assembly.",
+   "gold": "definition",
+   "pred": "application",
+   "difficulty": "medium",
+   "form": "imperative",
+   "challenge": false,
+   "probs": {
+    "definition": 0.259764,
+    "explanation": 0.0468,
+    "comparison": 0.074861,
+    "application": 0.618575
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0154",
+   "text": "A sugarcane grower in Maharashtra cannot decide whether to switch to drip or stay with furrow irrigation. Weigh the two options for him.",
+   "gold": "comparison",
+   "pred": "application",
+   "difficulty": "hard",
+   "form": "scenario",
+   "challenge": true,
+   "probs": {
+    "definition": 0.008836,
+    "explanation": 0.111322,
+    "comparison": 0.258488,
+    "application": 0.621354
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0163",
+   "text": "fast twitch vs slow twitch muscle fibres",
+   "gold": "comparison",
+   "pred": "definition",
+   "difficulty": "medium",
+   "form": "imperative",
+   "challenge": false,
+   "probs": {
+    "definition": 0.850194,
+    "explanation": 0.045958,
+    "comparison": 0.081256,
+    "application": 0.022592
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0168",
+   "text": "Account for the acidic nature of phenol.",
+   "gold": "explanation",
+   "pred": "definition",
+   "difficulty": "medium",
+   "form": "imperative",
+   "challenge": false,
+   "probs": {
+    "definition": 0.366259,
+    "explanation": 0.15993,
+    "comparison": 0.177699,
+    "application": 0.296111
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0169",
+   "text": "What is a nucleotide, and what are its three components?",
+   "gold": "definition",
+   "pred": "application",
+   "difficulty": "medium",
+   "form": "compound",
+   "challenge": false,
+   "probs": {
+    "definition": 0.290739,
+    "explanation": 0.006477,
+    "comparison": 0.020849,
+    "application": 0.681935
+   },
+   "cfg": "application"
+  },
+  {
+   "id": "te-0230",
+   "text": "how do i use a heart rate monitor to track my training load",
+   "gold": "application",
+   "pred": "explanation",
+   "difficulty": "hard",
+   "form": "how-question",
+   "challenge": true,
+   "probs": {
+    "definition": 0.000161,
+    "explanation": 0.969353,
+    "comparison": 4.8e-05,
+    "application": 0.030438
+   },
+   "cfg": "explanation"
+  },
+  {
+   "id": "te-0238",
+   "text": "how do i make a correlation heatmap in seaborn",
+   "gold": "application",
+   "pred": "explanation",
+   "difficulty": "hard",
+   "form": "how-question",
+   "challenge": true,
+   "probs": {
+    "definition": 0.000571,
+    "explanation": 0.997957,
+    "comparison": 0.000225,
+    "application": 0.001247
+   },
+   "cfg": "explanation"
+  },
+  {
+   "id": "te-0249",
+   "text": "Do millets have any nutritional edge over rice and wheat?",
+   "gold": "comparison",
+   "pred": "explanation",
+   "difficulty": "medium",
+   "form": "yes-no",
+   "challenge": false,
+   "probs": {
+    "definition": 0.13544,
+    "explanation": 0.393593,
+    "comparison": 0.377622,
+    "application": 0.093346
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0260",
+   "text": "What are biofertilisers? How are they better than chemical fertilisers?",
+   "gold": "comparison",
+   "pred": "explanation",
+   "difficulty": "medium",
+   "form": "compound",
+   "challenge": true,
+   "probs": {
+    "definition": 0.004592,
+    "explanation": 0.734201,
+    "comparison": 0.257519,
+    "application": 0.003687
+   },
+   "cfg": "explanation"
+  },
+  {
+   "id": "te-0279",
+   "text": "Is it possible for a citizen to go straight to the High Court if the police refuse to register an FIR? Advise.",
+   "gold": "application",
+   "pred": "comparison",
+   "difficulty": "hard",
+   "form": "yes-no",
+   "challenge": true,
+   "probs": {
+    "definition": 0.126977,
+    "explanation": 0.235259,
+    "comparison": 0.326322,
+    "application": 0.311442
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0289",
+   "text": "Is SLR parsing as powerful as LALR parsing?",
+   "gold": "comparison",
+   "pred": "definition",
+   "difficulty": "medium",
+   "form": "yes-no",
+   "challenge": false,
+   "probs": {
+    "definition": 0.520661,
+    "explanation": 0.002387,
+    "comparison": 0.476723,
+    "application": 0.000228
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0344",
+   "text": "Explain how a teacher could use spaced repetition to help students remember vocabulary.",
+   "gold": "application",
+   "pred": "explanation",
+   "difficulty": "hard",
+   "form": "imperative",
+   "challenge": true,
+   "probs": {
+    "definition": 0.000121,
+    "explanation": 0.99611,
+    "comparison": 0.000338,
+    "application": 0.00343
+   },
+   "cfg": "explanation"
+  },
+  {
+   "id": "te-0358",
+   "text": "What happens inside a smart meter between measuring power use and the reading showing up on the utility's server?",
+   "gold": "explanation",
+   "pred": "application",
+   "difficulty": "hard",
+   "form": "wh-question",
+   "challenge": true,
+   "probs": {
+    "definition": 0.006443,
+    "explanation": 0.311882,
+    "comparison": 0.019966,
+    "application": 0.661709
+   },
+   "cfg": "explanation"
+  },
+  {
+   "id": "te-0367",
+   "text": "Is there a reason we remember the first and last items in a list better than the middle ones?",
+   "gold": "explanation",
+   "pred": "comparison",
+   "difficulty": "hard",
+   "form": "yes-no",
+   "challenge": true,
+   "probs": {
+    "definition": 0.007466,
+    "explanation": 0.002532,
+    "comparison": 0.979641,
+    "application": 0.010361
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0376",
+   "text": "Ravi was arrested and not told the grounds of his arrest. Which fundamental right is violated, and what remedy can he seek?",
+   "gold": "application",
+   "pred": "definition",
+   "difficulty": "medium",
+   "form": "scenario",
+   "challenge": false,
+   "probs": {
+    "definition": 0.521489,
+    "explanation": 0.022534,
+    "comparison": 0.140124,
+    "application": 0.315852
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0412",
+   "text": "Bar chart vs histogram?",
+   "gold": "comparison",
+   "pred": "definition",
+   "difficulty": "medium",
+   "form": "wh-question",
+   "challenge": false,
+   "probs": {
+    "definition": 0.825628,
+    "explanation": 0.039248,
+    "comparison": 0.104172,
+    "application": 0.030952
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0417",
+   "text": "What do we call the interval between one note and the next note of the same name, eight steps higher?",
+   "gold": "definition",
+   "pred": "application",
+   "difficulty": "medium",
+   "form": "wh-question",
+   "challenge": false,
+   "probs": {
+    "definition": 0.212037,
+    "explanation": 0.037537,
+    "comparison": 0.270059,
+    "application": 0.480367
+   },
+   "cfg": null
+  },
+  {
+   "id": "te-0431",
+   "text": "Why can't a graph with more than two odd-degree vertices have an Euler path?",
+   "gold": "explanation",
+   "pred": "comparison",
+   "difficulty": "easy",
+   "form": "wh-question",
+   "challenge": false,
+   "probs": {
+    "definition": 0.000425,
+    "explanation": 0.056647,
+    "comparison": 0.939173,
+    "application": 0.003756
+   },
+   "cfg": "comparison"
+  }
+ ],
+ "core": {
+  "tagger_upos_acc_ewt": 0.950108,
+  "tagger_xpos_acc_ewt": 0.943054,
+  "parser_uas_ewt": 0.854308,
+  "parser_las_ewt": 0.8245,
+  "lemma_acc_ewt": 0.979397,
+  "tokenizer_f1": null
+ }
+}
