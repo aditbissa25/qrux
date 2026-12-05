@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Universal Dependencies treebanks (downloaded by scripts/train_all.sh)
+data/ud/
+logs/
+
+# Web
+node_modules/
+web/dist/
+.vercel/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# report build intermediates
+report/build/

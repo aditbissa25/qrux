@@ -1,0 +1,2 @@
+# Runtime: the engine itself is pure Python; the web API needs Flask.
+flask>=3.0
