@@ -13,6 +13,7 @@ python scripts/train_lemmatizer.py               # models/lemma.json
 python scripts/train_tagger.py --jackknife 4     # jack-knifed tags for parser training
 python scripts/train_tagger.py                   # models/tagger.json
 python scripts/train_parser.py --epochs 8        # models/depparse.json
+python scripts/eval_tokenizer.py                 # tokenizer F1 -> models/core_report.json
 cp qrux_nlp/grammar/question.cfg models/grammar.cfg
 python scripts/train_classifier.py               # models/classifier.json, models/templates.json
 python scripts/evaluate.py                       # models/eval_report.json, docs/figures/

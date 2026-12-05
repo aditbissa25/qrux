@@ -1,10 +1,10 @@
 {
  "meta": {
-  "created": "2026-12-05T16:28:33+0530",
+  "created": "2026-12-05T16:30:03+0530",
   "test_file": "data/test.jsonl",
   "n_test": 440,
   "n_train": 1428,
-  "seconds": 24.8,
+  "seconds": 25.3,
   "C": 10.0
  },
  "test": {
@@ -1494,6 +1494,6 @@
   "parser_uas_ewt": 0.854308,
   "parser_las_ewt": 0.8245,
   "lemma_acc_ewt": 0.979397,
-  "tokenizer_f1": null
+  "tokenizer_f1": 0.973651
  }
 }
