@@ -1,0 +1,439 @@
+{
+ "lemmatizer": {
+  "dev_acc_gold_upos": 0.987028,
+  "ewt_test_acc_gold_upos": 0.979397,
+  "gum_test_acc_gold_upos": 0.992922,
+  "rules": 507,
+  "exceptions": 2621,
+  "max_suffix": 6,
+  "min_support": 2,
+  "stopwords": 200,
+  "file_bytes": 58490,
+  "training_sentences": 23858
+ },
+ "updated_at": "2026-12-05T15:49:01+0530",
+ "tagger_experiment_upos": {
+  "best_epoch": 12,
+  "dev_acc": 0.958905,
+  "history": [
+   {
+    "epoch": 1,
+    "train_acc": 0.919499,
+    "dev_acc": 0.949838
+   },
+   {
+    "epoch": 2,
+    "train_acc": 0.958286,
+    "dev_acc": 0.954437
+   },
+   {
+    "epoch": 3,
+    "train_acc": 0.970277,
+    "dev_acc": 0.95684
+   },
+   {
+    "epoch": 4,
+    "train_acc": 0.977446,
+    "dev_acc": 0.957666
+   },
+   {
+    "epoch": 5,
+    "train_acc": 0.981779,
+    "dev_acc": 0.95776
+   },
+   {
+    "epoch": 6,
+    "train_acc": 0.985166,
+    "dev_acc": 0.957722
+   },
+   {
+    "epoch": 7,
+    "train_acc": 0.987206,
+    "dev_acc": 0.958023
+   },
+   {
+    "epoch": 8,
+    "train_acc": 0.988752,
+    "dev_acc": 0.95806
+   },
+   {
+    "epoch": 9,
+    "train_acc": 0.989946,
+    "dev_acc": 0.958267
+   },
+   {
+    "epoch": 10,
+    "train_acc": 0.990669,
+    "dev_acc": 0.958361
+   },
+   {
+    "epoch": 11,
+    "train_acc": 0.991665,
+    "dev_acc": 0.958736
+   },
+   {
+    "epoch": 12,
+    "train_acc": 0.992285,
+    "dev_acc": 0.958905
+   }
+  ]
+ },
+ "tagger_experiment_xpos": {
+  "best_epoch": 8,
+  "dev_acc": 0.954963,
+  "history": [
+   {
+    "epoch": 1,
+    "train_acc": 0.914719,
+    "dev_acc": 0.944055
+   },
+   {
+    "epoch": 2,
+    "train_acc": 0.958468,
+    "dev_acc": 0.949875
+   },
+   {
+    "epoch": 3,
+    "train_acc": 0.971695,
+    "dev_acc": 0.951602
+   },
+   {
+    "epoch": 4,
+    "train_acc": 0.979172,
+    "dev_acc": 0.953405
+   },
+   {
+    "epoch": 5,
+    "train_acc": 0.983785,
+    "dev_acc": 0.953968
+   },
+   {
+    "epoch": 6,
+    "train_acc": 0.986969,
+    "dev_acc": 0.9547
+   },
+   {
+    "epoch": 7,
+    "train_acc": 0.988886,
+    "dev_acc": 0.954756
+   },
+   {
+    "epoch": 8,
+    "train_acc": 0.990563,
+    "dev_acc": 0.954963
+   },
+   {
+    "epoch": 9,
+    "train_acc": 0.991514,
+    "dev_acc": 0.95485
+   },
+   {
+    "epoch": 10,
+    "train_acc": 0.992606,
+    "dev_acc": 0.954587
+   },
+   {
+    "epoch": 11,
+    "train_acc": 0.993439,
+    "dev_acc": 0.954437
+   },
+   {
+    "epoch": 12,
+    "train_acc": 0.994091,
+    "dev_acc": 0.954418
+   }
+  ]
+ },
+ "tagger": {
+  "mode": "joint UPOS|XPOS",
+  "training_sentences": 23858,
+  "epochs_run": 12,
+  "best_epoch": 12,
+  "history": [
+   {
+    "epoch": 1,
+    "train_acc": 0.901853,
+    "dev_acc": 0.936133
+   },
+   {
+    "epoch": 2,
+    "train_acc": 0.945331,
+    "dev_acc": 0.942347
+   },
+   {
+    "epoch": 3,
+    "train_acc": 0.95936,
+    "dev_acc": 0.944506
+   },
+   {
+    "epoch": 4,
+    "train_acc": 0.967396,
+    "dev_acc": 0.946083
+   },
+   {
+    "epoch": 5,
+    "train_acc": 0.97316,
+    "dev_acc": 0.947547
+   },
+   {
+    "epoch": 6,
+    "train_acc": 0.977231,
+    "dev_acc": 0.947829
+   },
+   {
+    "epoch": 7,
+    "train_acc": 0.980781,
+    "dev_acc": 0.948336
+   },
+   {
+    "epoch": 8,
+    "train_acc": 0.983384,
+    "dev_acc": 0.948317
+   },
+   {
+    "epoch": 9,
+    "train_acc": 0.985413,
+    "dev_acc": 0.948636
+   },
+   {
+    "epoch": 10,
+    "train_acc": 0.98668,
+    "dev_acc": 0.948786
+   },
+   {
+    "epoch": 11,
+    "train_acc": 0.987668,
+    "dev_acc": 0.949105
+   },
+   {
+    "epoch": 12,
+    "train_acc": 0.988809,
+    "dev_acc": 0.949181
+   }
+  ],
+  "classes": 112,
+  "tagdict_entries": 1088,
+  "features_seen": 520965,
+  "features_before_pruning": 180226,
+  "features_after_pruning": 80829,
+  "weights_before_pruning": 555545,
+  "weights_after_pruning": 241817,
+  "prune_threshold": 1.0,
+  "pruning_search": [
+   {
+    "threshold": 0.5,
+    "bytes": 8196569,
+    "upos_acc": 0.958755,
+    "xpos_acc": 0.95515,
+    "joint_acc": 0.949012,
+    "tokens": 53267
+   },
+   {
+    "threshold": 1.0,
+    "bytes": 4301820,
+    "upos_acc": 0.957685,
+    "xpos_acc": 0.954287,
+    "joint_acc": 0.947866,
+    "tokens": 53267
+   },
+   {
+    "threshold": 2.0,
+    "bytes": 2210281,
+    "upos_acc": 0.953067,
+    "xpos_acc": 0.948993,
+    "joint_acc": 0.942441,
+    "tokens": 53267
+   },
+   {
+    "threshold": 3.0,
+    "bytes": 1078103,
+    "upos_acc": 0.944431,
+    "xpos_acc": 0.940169,
+    "joint_acc": 0.932491,
+    "tokens": 53267
+   },
+   {
+    "threshold": 5.0,
+    "bytes": 255895,
+    "upos_acc": 0.91261,
+    "xpos_acc": 0.909362,
+    "joint_acc": 0.897798,
+    "tokens": 53267
+   }
+  ],
+  "file_bytes": 4302094,
+  "train_seconds": 52.8,
+  "dev": {
+   "upos_acc": 0.957685,
+   "xpos_acc": 0.954287,
+   "joint_acc": 0.947866,
+   "tokens": 53267
+  },
+  "ewt_test": {
+   "upos_acc": 0.950108,
+   "xpos_acc": 0.943054,
+   "joint_acc": 0.936837,
+   "tokens": 25094
+  },
+  "gum_test": {
+   "upos_acc": 0.962214,
+   "xpos_acc": 0.95908,
+   "joint_acc": 0.953164,
+   "tokens": 28397
+  }
+ },
+ "parser": {
+  "training_sentences": 23858,
+  "training_tags": "jackknifed (4-fold) predicted XPOS",
+  "nonprojective_trees_lifted": 628,
+  "lifts": 811,
+  "classes": 94,
+  "templates": 86,
+  "epochs_run": 8,
+  "best_epoch": 8,
+  "history": [
+   {
+    "epoch": 1,
+    "errors": 90258,
+    "dev_uas": 0.821878,
+    "dev_las": 0.788912
+   },
+   {
+    "epoch": 2,
+    "errors": 73391,
+    "dev_uas": 0.841835,
+    "dev_las": 0.810164
+   },
+   {
+    "epoch": 3,
+    "errors": 63010,
+    "dev_uas": 0.846941,
+    "dev_las": 0.815439
+   },
+   {
+    "epoch": 4,
+    "errors": 55246,
+    "dev_uas": 0.849569,
+    "dev_las": 0.818875
+   },
+   {
+    "epoch": 5,
+    "errors": 49047,
+    "dev_uas": 0.850283,
+    "dev_las": 0.819626
+   },
+   {
+    "epoch": 6,
+    "errors": 43972,
+    "dev_uas": 0.850414,
+    "dev_las": 0.820414
+   },
+   {
+    "epoch": 7,
+    "errors": 39941,
+    "dev_uas": 0.852104,
+    "dev_las": 0.822085
+   },
+   {
+    "epoch": 8,
+    "errors": 35946,
+    "dev_uas": 0.853099,
+    "dev_las": 0.822873
+   }
+  ],
+  "features_seen": 4298475,
+  "features_before_pruning": 756241,
+  "features_after_pruning": 283298,
+  "weights_before_pruning": 4055295,
+  "weights_after_pruning": 689901,
+  "prune_threshold": 2.0,
+  "pruning_search": [
+   {
+    "threshold": 0.5,
+    "bytes": 48510504,
+    "features": 584770,
+    "weights": 3121432,
+    "uas": 0.852686,
+    "las": 0.822479,
+    "uas_no_punct": 0.858142,
+    "las_no_punct": 0.823618,
+    "sentences": 3576
+   },
+   {
+    "threshold": 1.0,
+    "bytes": 26711405,
+    "features": 458210,
+    "weights": 1549862,
+    "uas": 0.851691,
+    "las": 0.82109,
+    "uas_no_punct": 0.856808,
+    "las_no_punct": 0.821833,
+    "sentences": 3576
+   },
+   {
+    "threshold": 2.0,
+    "bytes": 13095742,
+    "features": 283298,
+    "weights": 689901,
+    "uas": 0.850151,
+    "las": 0.819738,
+    "uas_no_punct": 0.855582,
+    "las_no_punct": 0.820822,
+    "sentences": 3576
+   },
+   {
+    "threshold": 3.0,
+    "bytes": 6356332,
+    "features": 156445,
+    "weights": 315116,
+    "uas": 0.837648,
+    "las": 0.806541,
+    "uas_no_punct": 0.845257,
+    "las_no_punct": 0.809766,
+    "sentences": 3576
+   }
+  ],
+  "file_bytes": 13096841,
+  "train_seconds": 359.6,
+  "dev_predicted_tags": {
+   "uas": 0.850151,
+   "las": 0.819738,
+   "uas_no_punct": 0.855582,
+   "las_no_punct": 0.820822,
+   "sentences": 3576
+  },
+  "ewt_test_predicted_tags": {
+   "uas": 0.854308,
+   "las": 0.8245,
+   "uas_no_punct": 0.857351,
+   "las_no_punct": 0.823711,
+   "sentences": 2077
+  },
+  "ewt_test_gold_tags": {
+   "uas": 0.875428,
+   "las": 0.855224,
+   "uas_no_punct": 0.879353,
+   "las_no_punct": 0.856487,
+   "sentences": 2077
+  },
+  "gum_test_predicted_tags": {
+   "uas": 0.853506,
+   "las": 0.822869,
+   "uas_no_punct": 0.861512,
+   "las_no_punct": 0.826659,
+   "sentences": 1464
+  },
+  "gum_test_gold_tags": {
+   "uas": 0.873473,
+   "las": 0.85333,
+   "uas_no_punct": 0.881273,
+   "las_no_punct": 0.858373,
+   "sentences": 1464
+  }
+ },
+ "jackknife": {
+  "folds": 4,
+  "epochs": 12,
+  "joint_acc_on_train": 0.953217
+ }
+}
