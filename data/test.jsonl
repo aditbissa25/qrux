@@ -1,0 +1,440 @@
+{"id": "te-0001", "text": "What is the purpose of a key signature at the start of a stave?", "label": "explanation", "subject": "Music Theory", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0002", "text": "A doctor's report says the patient has 'bradycardia'. What does that term mean?", "label": "definition", "subject": "Medicine", "form": "scenario", "difficulty": "hard", "challenge": true}
+{"id": "te-0003", "text": "Why do companies sign film stars as brand ambassadors?", "label": "explanation", "subject": "Marketing", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0004", "text": "Why do legged robots need dynamic balance control?", "label": "explanation", "subject": "Robotics", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0005", "text": "What causes a total solar eclipse?", "label": "explanation", "subject": "Astronomy", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0006", "text": "How is specific heat capacity defined?", "label": "definition", "subject": "Thermodynamics", "form": "how-question", "difficulty": "medium", "challenge": true}
+{"id": "te-0007", "text": "Apply Kant's categorical imperative to decide whether it is acceptable to lie to protect a friend.", "label": "application", "subject": "Philosophy", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0008", "text": "Predict the major product when propene reacts with HBr in the presence of peroxide.", "label": "application", "subject": "Organic Chemistry", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0009", "text": "What is the role of concentrated sulphuric acid in esterification?", "label": "explanation", "subject": "Organic Chemistry", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0010", "text": "While reading the business page, Anu sees that the RBI has changed the 'repo rate'. What is the repo rate?", "label": "definition", "subject": "Finance", "form": "scenario", "difficulty": "hard", "challenge": true}
+{"id": "te-0011", "text": "What makes the Sundarbans suitable for mangrove forests?", "label": "explanation", "subject": "Indian Geography", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0012", "text": "Explain how you would build a spelling corrector for a search box using edit distance.", "label": "application", "subject": "Information Retrieval", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0013", "text": "Explain what is meant by an ambiguous grammar.", "label": "definition", "subject": "Compiler Design", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0014", "text": "How does vitamin D help the body absorb calcium?", "label": "explanation", "subject": "Nutrition", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0015", "text": "Your gym trainer says you can use either free weights or machines for strength training. Weigh up the advantages of each.", "label": "comparison", "subject": "Sports Science", "form": "scenario", "difficulty": "hard", "challenge": true}
+{"id": "te-0016", "text": "Briefly, what does the term 'groupthink' refer to in social psychology?", "label": "definition", "subject": "Psychology", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0017", "text": "Define a chiral carbon.", "label": "definition", "subject": "Organic Chemistry", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0018", "text": "Compare the amendment procedures of the Indian and American constitutions.", "label": "comparison", "subject": "Law", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0019", "text": "What is inflation? Why does it eat into the value of savings?", "label": "explanation", "subject": "Economics", "form": "compound", "difficulty": "medium"}
+{"id": "te-0020", "text": "What separates a priori knowledge from a posteriori knowledge?", "label": "comparison", "subject": "Philosophy", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0021", "text": "Compare brown rice with polished white rice in nutritional value.", "label": "comparison", "subject": "Nutrition", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0022", "text": "How do the Eastern Ghats differ from the Western Ghats?", "label": "comparison", "subject": "Indian Geography", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0023", "text": "How does the baroreceptor reflex keep blood pressure stable?", "label": "explanation", "subject": "Physiology", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0024", "text": "Can you tell me what an action potential is?", "label": "definition", "subject": "Physiology", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0025", "text": "A hospital must choose between an MRI and a CT scan for a suspected brain bleed. Compare the two in terms of speed and detail.", "label": "comparison", "subject": "Medicine", "form": "scenario", "difficulty": "hard", "challenge": true}
+{"id": "te-0026", "text": "Compare Gothic and Romanesque architecture.", "label": "comparison", "subject": "Architecture", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0027", "text": "How does the publish-subscribe model in MQTT work?", "label": "explanation", "subject": "Internet of Things", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0028", "text": "Define a regular expression for identifiers that begin with a letter followed by any number of letters or digits.", "label": "application", "subject": "Compiler Design", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0029", "text": "How can MQTT be used to switch the lights in a smart home on and off?", "label": "application", "subject": "Internet of Things", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0030", "text": "What is a black hole and how is it formed?", "label": "explanation", "subject": "Astronomy", "form": "compound", "difficulty": "medium"}
+{"id": "te-0031", "text": "Why is lexical analysis kept separate from syntax analysis?", "label": "explanation", "subject": "Compiler Design", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0032", "text": "Explain the role of lactate during high-intensity exercise.", "label": "explanation", "subject": "Sports Science", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0033", "text": "What is the truth value of (p → q) ∧ ¬q when p is true and q is false?", "label": "application", "subject": "Discrete Mathematics", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0034", "text": "What is a nebula, and how is it different from a galaxy?", "label": "comparison", "subject": "Astronomy", "form": "compound", "difficulty": "medium"}
+{"id": "te-0035", "text": "A plot measures 30 m by 40 m and the permissible FSI is 1.5. What is the maximum built-up area allowed?", "label": "application", "subject": "Architecture", "form": "scenario", "difficulty": "easy"}
+{"id": "te-0036", "text": "Find the total calories in a meal with 30 g protein, 50 g carbohydrate and 20 g fat.", "label": "application", "subject": "Nutrition", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0037", "text": "Give the meaning of homeostasis as used in human physiology.", "label": "definition", "subject": "Medicine/Physiology", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0038", "text": "Suggest a crop rotation plan for a Punjab farmer who grows only wheat and paddy and is worried about falling soil fertility.", "label": "application", "subject": "Agriculture", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0039", "text": "Explain what happens to sales and profits at each stage of the product life cycle.", "label": "explanation", "subject": "Marketing", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0040", "text": "Expand the acronym MQTT.", "label": "definition", "subject": "Internet of Things", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0041", "text": "What would happen to kharif rice yields if the monsoon arrived three weeks late?", "label": "application", "subject": "Agriculture", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0042", "text": "Define precision in information retrieval.", "label": "definition", "subject": "Information Retrieval", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0043", "text": "What does the term enthalpy of formation refer to?", "label": "definition", "subject": "Thermodynamics", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0044", "text": "Apply the idea of 'balance of power' to explain why Britain entered the First World War.", "label": "application", "subject": "World History", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0045", "text": "Why does a minor chord sound sad to most listeners?", "label": "explanation", "subject": "Music Theory", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0046", "text": "Is ghee healthier than refined vegetable oil?", "label": "comparison", "subject": "Nutrition", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0047", "text": "A cricket ball tends to swing more on overcast days. Why does this happen?", "label": "explanation", "subject": "Sports Science", "form": "scenario", "difficulty": "hard", "challenge": true}
+{"id": "te-0048", "text": "Describe how an ultrasonic sensor lets a robot judge the distance to an obstacle.", "label": "explanation", "subject": "Robotics", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0049", "text": "Compare the Boolean model and the vector space model of retrieval.", "label": "comparison", "subject": "Information Retrieval", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0050", "text": "How can satellite imagery be used to track glacier retreat in the Himalayas?", "label": "application", "subject": "Indian Geography", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0051", "text": "Work out the phenotypic ratio of the cross RrYy x rryy.", "label": "application", "subject": "Genetics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0052", "text": "Distinguish between fundamental rights and directive principles.", "label": "comparison", "subject": "Law", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0053", "text": "State the first law of thermodynamics and explain its significance for heat engines.", "label": "explanation", "subject": "Thermodynamics", "form": "compound", "difficulty": "hard"}
+{"id": "te-0054", "text": "Define photoperiodism and explain how it controls flowering in crops.", "label": "explanation", "subject": "Agriculture", "form": "compound", "difficulty": "hard", "challenge": true}
+{"id": "te-0055", "text": "How does socialisation take place in early childhood?", "label": "explanation", "subject": "Sociology", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0056", "text": "Why does every financial planner insist on diversification?", "label": "explanation", "subject": "Finance", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0057", "text": "What is a cadence in music?", "label": "definition", "subject": "Music Theory", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0058", "text": "Explain the term 'minimum support price' as used in Indian agriculture.", "label": "definition", "subject": "Agriculture", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0059", "text": "What is meant by the categorical imperative in Kant's ethics?", "label": "definition", "subject": "Philosophy", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0060", "text": "A colour-blind man marries a woman who is a carrier. What is the probability that their son will be colour-blind?", "label": "application", "subject": "Genetics", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0061", "text": "Redesign a cluttered pie chart of 12 product categories so that it is easier to read.", "label": "application", "subject": "Data Visualization", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0062", "text": "Define green manuring.", "label": "definition", "subject": "Agriculture", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0063", "text": "What is epistemology?", "label": "definition", "subject": "Philosophy", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0064", "text": "Which chart would you use to show monthly rainfall in Mumbai over ten years?", "label": "application", "subject": "Data Visualization", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0065", "text": "How can classical conditioning lead to phobias?", "label": "explanation", "subject": "Psychology", "form": "how-question", "difficulty": "medium", "challenge": true}
+{"id": "te-0066", "text": "Define operant conditioning in one line.", "label": "definition", "subject": "Psychology", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0067", "text": "Why did the joint family system weaken in urban India?", "label": "explanation", "subject": "Sociology", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0068", "text": "How can soil testing be used to decide the right fertiliser dose for a field?", "label": "application", "subject": "Agriculture", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0069", "text": "Why is the empty set a subset of every set?", "label": "explanation", "subject": "Discrete Mathematics", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0070", "text": "Design a cross-ventilation layout for a classroom in a hot and humid coastal town.", "label": "application", "subject": "Architecture", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0071", "text": "Design a simple experiment to test whether background music improves concentration while studying.", "label": "application", "subject": "Psychology", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0072", "text": "Explain what psychologists mean by 'learned helplessness'.", "label": "definition", "subject": "Psychology", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0073", "text": "Describe how a lexical analyser recognises identifiers using a finite automaton.", "label": "explanation", "subject": "Compiler Design", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0074", "text": "Define an adiabatic process.", "label": "definition", "subject": "Thermodynamics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0075", "text": "Describe how mutations in BRCA1 raise the risk of breast cancer.", "label": "explanation", "subject": "Genetics", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0076", "text": "Why do farmers leave a field fallow for a season?", "label": "explanation", "subject": "Agriculture", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0077", "text": "What does tf-idf stand for?", "label": "definition", "subject": "Information Retrieval", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0078", "text": "Define a choropleth map.", "label": "definition", "subject": "Data Visualization", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0079", "text": "How can a small shop use WhatsApp Business to get more repeat customers?", "label": "application", "subject": "Marketing", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0080", "text": "Name the defence mechanism in which a person attributes their own unacceptable feelings to someone else.", "label": "definition", "subject": "Psychology", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0081", "text": "A self-driving car must choose between hitting one pedestrian or swerving into five. How would a utilitarian resolve this?", "label": "application", "subject": "Philosophy", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0082", "text": "A star shows a parallax of 0.25 arcseconds. Find its distance in parsecs.", "label": "application", "subject": "Astronomy", "form": "scenario", "difficulty": "easy"}
+{"id": "te-0083", "text": "What is a writ of mandamus? How is it different from certiorari?", "label": "comparison", "subject": "Law", "form": "compound", "difficulty": "medium", "challenge": true}
+{"id": "te-0084", "text": "Compare alluvial soil and black soil.", "label": "comparison", "subject": "Indian Geography", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0085", "text": "How does Kant justify the categorical imperative?", "label": "explanation", "subject": "Philosophy", "form": "how-question", "difficulty": "medium"}
+{"id": "te-0086", "text": "How does a civil case differ from a criminal case?", "label": "comparison", "subject": "Law", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0087", "text": "A company has current assets of ₹5 lakh and current liabilities of ₹2.5 lakh. Find its current ratio and comment on it.", "label": "application", "subject": "Finance", "form": "scenario", "difficulty": "easy"}
+{"id": "te-0088", "text": "Is digital marketing more effective than newspaper ads for a neighbourhood bakery?", "label": "comparison", "subject": "Marketing", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0089", "text": "Rank three documents for the query 'solar panel' by simple term-frequency scoring: D1 'solar panel price', D2 'solar energy', D3 'panel discussion'.", "label": "application", "subject": "Information Retrieval", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0090", "text": "A two-link planar arm has links of 1 m and 0.5 m with joint angles of 30° and 45°. Find the end-effector position.", "label": "application", "subject": "Robotics", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0091", "text": "What is rasterization?", "label": "definition", "subject": "Computer Graphics", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0092", "text": "How would you use an ECG to check whether a patient has an irregular heartbeat?", "label": "application", "subject": "Medicine", "form": "how-question", "difficulty": "medium"}
+{"id": "te-0093", "text": "Calculate the population density of a district with 24 lakh people spread over 4,000 sq km.", "label": "application", "subject": "Indian Geography", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0094", "text": "Find the LCM of 18, 24 and 40 using prime factorisation.", "label": "application", "subject": "Discrete Mathematics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0095", "text": "What is meant by the data-ink ratio?", "label": "definition", "subject": "Data Visualization", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0096", "text": "What is the role of Rhizobium bacteria in pulse cultivation?", "label": "explanation", "subject": "Agriculture", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0097", "text": "Which is more stable, a primary or a tertiary carbocation, and why?", "label": "comparison", "subject": "Organic Chemistry", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0098", "text": "Why is low power consumption so critical for IoT sensor nodes?", "label": "explanation", "subject": "Internet of Things", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0099", "text": "Why are stepper motors chosen over DC motors for 3D printer axes?", "label": "comparison", "subject": "Robotics", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0100", "text": "What is the importance of relevance feedback in an IR system?", "label": "explanation", "subject": "Information Retrieval", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0101", "text": "Explain the difference between simple and compound interest.", "label": "comparison", "subject": "Finance", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0102", "text": "What is a DFA? Draw one that accepts binary strings ending in 01.", "label": "application", "subject": "Compiler Design", "form": "compound", "difficulty": "hard", "challenge": true}
+{"id": "te-0103", "text": "What is a doab?", "label": "definition", "subject": "Indian Geography", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0104", "text": "Can participant observation be used to study the culture of a college hostel?", "label": "application", "subject": "Sociology", "form": "yes-no", "difficulty": "medium"}
+{"id": "te-0105", "text": "Define anomie as Durkheim used it.", "label": "definition", "subject": "Sociology", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0106", "text": "Differentiate between raster and vector graphics.", "label": "comparison", "subject": "Computer Graphics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0107", "text": "What is the term for the rectangular area of the screen onto which a scene is mapped?", "label": "definition", "subject": "Computer Graphics", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0108", "text": "Discuss the role of caste in Indian electoral politics.", "label": "explanation", "subject": "Sociology", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0109", "text": "forward kinematics vs inverse kinematics, whats the difference", "label": "comparison", "subject": "Robotics", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0110", "text": "What is a Hamiltonian path? Give one example.", "label": "definition", "subject": "Discrete Mathematics", "form": "compound", "difficulty": "medium"}
+{"id": "te-0111", "text": "Calculate the distance in kilometres travelled by light in one year.", "label": "application", "subject": "Astronomy", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0112", "text": "What makes iodine so important in our diet?", "label": "explanation", "subject": "Nutrition", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0113", "text": "Compare Marx's and Weber's views on social stratification.", "label": "comparison", "subject": "Sociology", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0114", "text": "Explain the Hardy-Weinberg principle and use it to find the carrier frequency when 1 in 10,000 people has a recessive disorder.", "label": "application", "subject": "Genetics", "form": "compound", "difficulty": "hard", "challenge": true}
+{"id": "te-0115", "text": "Why do we feel thirsty after eating salty food?", "label": "explanation", "subject": "Physiology", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0116", "text": "Compare drip irrigation with flood irrigation in terms of water use.", "label": "comparison", "subject": "Agriculture", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0117", "text": "What is the output torque when a motor giving 2 N·m drives a gearbox with a 5:1 reduction?", "label": "application", "subject": "Robotics", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0118", "text": "A coffee chain is losing college students to cheaper competitors. Suggest a promotion strategy to win them back.", "label": "application", "subject": "Marketing", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0119", "text": "Describe how urbanisation changes traditional gender roles.", "label": "explanation", "subject": "Sociology", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0120", "text": "Explain the AIDA model and apply it to design a poster for a college fest.", "label": "application", "subject": "Marketing", "form": "compound", "difficulty": "hard", "challenge": true}
+{"id": "te-0121", "text": "A search for 'jaguar' returns a mix of cars and animals. How would you improve the results?", "label": "application", "subject": "Information Retrieval", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0122", "text": "What will be the weight of a 60 kg astronaut on the Moon?", "label": "application", "subject": "Astronomy", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0123", "text": "Explain the concept of opportunity cost in one sentence.", "label": "definition", "subject": "Economics", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0124", "text": "Sanskritisation meaning", "label": "definition", "subject": "Sociology", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0125", "text": "Compare B2B and B2C marketing.", "label": "comparison", "subject": "Marketing", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0126", "text": "Define the term 'western disturbances'.", "label": "definition", "subject": "Indian Geography", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0127", "text": "Prepare a social media plan for launching a new millet-based snack.", "label": "application", "subject": "Marketing", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0128", "text": "A city is choosing between a flyover and a metro line to ease traffic on a busy road. Which is the better option, and why?", "label": "comparison", "subject": "Architecture", "form": "scenario", "difficulty": "hard", "challenge": true}
+{"id": "te-0129", "text": "Name the practice of growing two or more crops in alternate rows on the same field.", "label": "definition", "subject": "Agriculture", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0130", "text": "How does PageRank decide which web pages are important?", "label": "explanation", "subject": "Information Retrieval", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0131", "text": "Define the probabilistic retrieval model. How does it differ from the language-modelling approach?", "label": "comparison", "subject": "Information Retrieval", "form": "compound", "difficulty": "hard", "challenge": true}
+{"id": "te-0132", "text": "Design a questionnaire to measure social mobility among first-generation college students.", "label": "application", "subject": "Sociology", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0133", "text": "How does a PID controller hold a robot arm at the desired angle?", "label": "explanation", "subject": "Robotics", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0134", "text": "Contrast push and pull promotional strategies.", "label": "comparison", "subject": "Marketing", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0135", "text": "Why did Descartes doubt everything except the fact that he was thinking?", "label": "explanation", "subject": "Philosophy", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0136", "text": "What are the advantages and disadvantages of 3D charts compared with 2D charts?", "label": "comparison", "subject": "Data Visualization", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0137", "text": "Explain how social control in villages differs from that in cities.", "label": "comparison", "subject": "Sociology", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0138", "text": "What is the monsoon? Explain the mechanism behind the Indian monsoon.", "label": "explanation", "subject": "Indian Geography", "form": "compound", "difficulty": "medium"}
+{"id": "te-0139", "text": "If you had ₹50,000 to invest for one year, how would you split it to balance risk and return?", "label": "application", "subject": "Finance", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0140", "text": "What does FSI stand for in building bye-laws?", "label": "definition", "subject": "Architecture", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0141", "text": "What is the name of the deficiency disease caused by a lack of vitamin C?", "label": "definition", "subject": "Nutrition", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0142", "text": "Calculate the target heart rate zone for a 20-year-old athlete training at 70-85% intensity.", "label": "application", "subject": "Sports Science", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0143", "text": "Plan a six-week training programme to improve a sprinter's 100 m time.", "label": "application", "subject": "Sports Science", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0144", "text": "What are the pros and cons of parallel projection versus perspective projection?", "label": "comparison", "subject": "Computer Graphics", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0145", "text": "Explain the meaning of 'tabula rasa' as used by Locke.", "label": "definition", "subject": "Philosophy", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0146", "text": "Jot down a one-line meaning of 'quorum' in a legislative assembly.", "label": "definition", "subject": "Law/Constitution", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0147", "text": "What is the mean arterial pressure for a blood pressure reading of 120/80 mmHg?", "label": "application", "subject": "Medicine", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0148", "text": "Calculate the EMI on a home loan of ₹20 lakh at 8% per annum for 15 years.", "label": "application", "subject": "Finance", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0149", "text": "What is a jaali in Mughal buildings?", "label": "definition", "subject": "Architecture", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0150", "text": "Why are courtyards common in traditional homes of hot, dry regions?", "label": "explanation", "subject": "Architecture", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0151", "text": "Compare Plato's and Aristotle's views on the theory of forms.", "label": "comparison", "subject": "Philosophy", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0152", "text": "Define utilitarianism briefly.", "label": "definition", "subject": "Philosophy", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0153", "text": "Differentiate between Himalayan and peninsular rivers.", "label": "comparison", "subject": "Indian Geography", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0154", "text": "A sugarcane grower in Maharashtra cannot decide whether to switch to drip or stay with furrow irrigation. Weigh the two options for him.", "label": "comparison", "subject": "Agriculture", "form": "scenario", "difficulty": "hard", "challenge": true}
+{"id": "te-0155", "text": "With a neat diagram, explain how a stepper motor rotates in discrete steps.", "label": "explanation", "subject": "Robotics", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0156", "text": "Explain the difference between type 1 and type 2 diabetes.", "label": "comparison", "subject": "Medicine", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0157", "text": "Identify the major key of a piece that has three sharps in its key signature.", "label": "application", "subject": "Music Theory", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0158", "text": "Explain how Euler's formula links the vertices, edges and faces of a planar graph.", "label": "explanation", "subject": "Discrete Mathematics", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0159", "text": "How do arteries differ from veins in structure?", "label": "comparison", "subject": "Physiology", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0160", "text": "Interpret the message of Plato's allegory of the cave.", "label": "explanation", "subject": "Philosophy", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0161", "text": "Distinguish between deontology and consequentialism.", "label": "comparison", "subject": "Philosophy", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0162", "text": "What is meant by the marketing mix? List its four elements.", "label": "definition", "subject": "Marketing", "form": "compound", "difficulty": "medium"}
+{"id": "te-0163", "text": "fast twitch vs slow twitch muscle fibres", "label": "comparison", "subject": "Sports Science", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0164", "text": "Explain the role of the symbol table during compilation.", "label": "explanation", "subject": "Compiler Design", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0165", "text": "Which crops would you recommend for a farmer on the black soil of the semi-arid Deccan plateau, and why?", "label": "application", "subject": "Indian Geography", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0166", "text": "Why is interval training preferred over continuous running for building speed?", "label": "comparison", "subject": "Sports Science", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0167", "text": "How would you apply Durkheim's theory of suicide to study farmer suicides in Vidarbha?", "label": "application", "subject": "Sociology", "form": "how-question", "difficulty": "medium"}
+{"id": "te-0168", "text": "Account for the acidic nature of phenol.", "label": "explanation", "subject": "Organic Chemistry", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0169", "text": "What is a nucleotide, and what are its three components?", "label": "definition", "subject": "Genetics", "form": "compound", "difficulty": "medium"}
+{"id": "te-0170", "text": "Two heterozygous tall pea plants (Tt) are crossed. What fraction of the offspring will be dwarf?", "label": "application", "subject": "Genetics", "form": "scenario", "difficulty": "easy"}
+{"id": "te-0171", "text": "How does Advaita Vedanta differ from Dvaita?", "label": "comparison", "subject": "Philosophy", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0172", "text": "Contrast Freud's and Erikson's views of personality development.", "label": "comparison", "subject": "Psychology", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0173", "text": "What is BMI? Calculate it for a person who weighs 55 kg and is 1.6 m tall.", "label": "application", "subject": "Nutrition", "form": "compound", "difficulty": "medium"}
+{"id": "te-0174", "text": "What is the significance of the Hardy-Weinberg principle?", "label": "explanation", "subject": "Genetics", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0175", "text": "Explain the sliding filament mechanism of muscle contraction.", "label": "explanation", "subject": "Physiology", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0176", "text": "Define a handle in bottom-up parsing.", "label": "definition", "subject": "Compiler Design", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0177", "text": "Use the idea of relative deprivation to analyse why protests broke out in a town where incomes were actually rising.", "label": "application", "subject": "Sociology", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0178", "text": "What is the term for the volume of blood pushed out by one ventricle in a single beat?", "label": "definition", "subject": "Physiology", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0179", "text": "How would you harmonise a simple folk tune using only chords I, IV and V?", "label": "application", "subject": "Music Theory", "form": "how-question", "difficulty": "medium"}
+{"id": "te-0180", "text": "What were the similarities between Italian fascism and German Nazism?", "label": "comparison", "subject": "World History", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0181", "text": "How can you tell ethanol and methanol apart using a simple chemical test?", "label": "application", "subject": "Organic Chemistry", "form": "how-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0182", "text": "Define liquidity ratio.", "label": "definition", "subject": "Finance", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0183", "text": "What does SLAM stand for in mobile robotics?", "label": "definition", "subject": "Robotics", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0184", "text": "How would you define nirvana in Buddhist philosophy?", "label": "definition", "subject": "Philosophy", "form": "how-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0185", "text": "Define fog computing in the context of IoT.", "label": "definition", "subject": "Internet of Things", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0186", "text": "How would you program a robot vacuum to cover an entire room without missing spots?", "label": "application", "subject": "Robotics", "form": "how-question", "difficulty": "medium"}
+{"id": "te-0187", "text": "How do flying buttresses support the walls of Gothic cathedrals?", "label": "explanation", "subject": "Architecture", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0188", "text": "Why is benzene unusually stable?", "label": "explanation", "subject": "Organic Chemistry", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0189", "text": "How would you orient a house in Bengaluru to cut down afternoon heat gain?", "label": "application", "subject": "Architecture", "form": "how-question", "difficulty": "medium"}
+{"id": "te-0190", "text": "Using the DDA algorithm, find the points between (2, 3) and (8, 7).", "label": "application", "subject": "Computer Graphics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0191", "text": "What is groupthink, and why does it lead to poor decisions?", "label": "explanation", "subject": "Psychology", "form": "compound", "difficulty": "medium"}
+{"id": "te-0192", "text": "A farmer has 3 hectares and wants to apply 120 kg of nitrogen per hectare using urea (46% N). How much urea should he buy?", "label": "application", "subject": "Agriculture", "form": "scenario", "difficulty": "easy"}
+{"id": "te-0193", "text": "What is the significance of Article 21 for personal liberty?", "label": "explanation", "subject": "Law", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0194", "text": "Define degrees of freedom for a robotic manipulator.", "label": "definition", "subject": "Robotics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0195", "text": "Define the term mercantilism.", "label": "definition", "subject": "World History", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0196", "text": "Elaborate on the difference between synthesized and inherited attributes.", "label": "comparison", "subject": "Compiler Design", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0197", "text": "Describe how introverts and extroverts differ in their response to social situations.", "label": "comparison", "subject": "Psychology", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0198", "text": "How does colour choice affect the readability of a chart?", "label": "explanation", "subject": "Data Visualization", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0199", "text": "How did Lenin's economic policies differ from Stalin's?", "label": "comparison", "subject": "World History", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0200", "text": "What is the purpose of the extra coordinate in homogeneous coordinates?", "label": "explanation", "subject": "Computer Graphics", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0201", "text": "Prove by induction that 1 + 3 + 5 + ... + (2n - 1) = n².", "label": "application", "subject": "Discrete Mathematics", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0202", "text": "How does compounding make savings grow faster over time?", "label": "explanation", "subject": "Finance", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0203", "text": "pigeonhole principle - what is it?", "label": "definition", "subject": "Discrete Mathematics", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0204", "text": "What is the significance of the 'veil of ignorance' in Rawls's theory of justice?", "label": "explanation", "subject": "Philosophy", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0205", "text": "How can operant conditioning be applied to reduce a child's tantrums at home?", "label": "application", "subject": "Psychology", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0206", "text": "What is the difference between a meteor and a meteorite?", "label": "comparison", "subject": "Astronomy", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0207", "text": "Explain why planets sometimes appear to move backwards across the night sky.", "label": "explanation", "subject": "Astronomy", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0208", "text": "How does the z-buffer algorithm remove hidden surfaces?", "label": "explanation", "subject": "Computer Graphics", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0209", "text": "Find the escape velocity from Earth's surface, taking R = 6400 km and g = 9.8 m/s².", "label": "application", "subject": "Astronomy", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0210", "text": "Someone needs 2000 kcal a day. How many grams of carbohydrate should they eat if carbs supply 55% of the energy?", "label": "application", "subject": "Nutrition", "form": "scenario", "difficulty": "easy"}
+{"id": "te-0211", "text": "Explain the basic structure doctrine laid down in the Kesavananda Bharati case.", "label": "explanation", "subject": "Law", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0212", "text": "A sensor draws 20 mA on average from a 2000 mAh battery. How many hours will the battery last?", "label": "application", "subject": "Internet of Things", "form": "scenario", "difficulty": "easy"}
+{"id": "te-0213", "text": "what is cardiac output exactly", "label": "definition", "subject": "Physiology", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0214", "text": "What is the importance of Durkheim's study of suicide for sociology?", "label": "explanation", "subject": "Sociology", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0215", "text": "How is mitosis different from meiosis?", "label": "comparison", "subject": "Genetics", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0216", "text": "Give the IUPAC name of the compound with the structure CH3-CO-CH2-CH3.", "label": "application", "subject": "Organic Chemistry", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0217", "text": "What is the difference between precision and recall?", "label": "comparison", "subject": "Information Retrieval", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0218", "text": "Compare the sympathetic and parasympathetic nervous systems.", "label": "comparison", "subject": "Physiology", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0219", "text": "Z-buffer?", "label": "definition", "subject": "Computer Graphics", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0220", "text": "Generate three-address code for the statement a = b * c + d / e.", "label": "application", "subject": "Compiler Design", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0221", "text": "What does the term 'epistasis' refer to?", "label": "definition", "subject": "Genetics", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0222", "text": "why does my phone get hot when it charges", "label": "explanation", "subject": "Thermodynamics", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0223", "text": "Compare incomplete dominance and codominance with one example each.", "label": "comparison", "subject": "Genetics", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0224", "text": "Explain the term 'periodization' as used in athletic training.", "label": "definition", "subject": "Sports Science", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0225", "text": "How does the Constitution of India define a 'Money Bill'?", "label": "definition", "subject": "Law", "form": "how-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0226", "text": "What is the term for the heat content of a system at constant pressure?", "label": "definition", "subject": "Thermodynamics", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0227", "text": "Would a log scale help if my sales chart has one month at 10 units and another at 10,000?", "label": "application", "subject": "Data Visualization", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0228", "text": "Name the hormone that lowers blood sugar and explain how it works.", "label": "explanation", "subject": "Physiology", "form": "compound", "difficulty": "hard", "challenge": true}
+{"id": "te-0229", "text": "Apply a scaling of 2 along x and 3 along y to the triangle with vertices (0,0), (1,0) and (0,1).", "label": "application", "subject": "Computer Graphics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0230", "text": "how do i use a heart rate monitor to track my training load", "label": "application", "subject": "Sports Science", "form": "how-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0231", "text": "How would you use PCR to check whether a meat sample contains pork DNA?", "label": "application", "subject": "Genetics", "form": "how-question", "difficulty": "medium"}
+{"id": "te-0232", "text": "Use the Socratic method to question the claim that money brings happiness.", "label": "application", "subject": "Philosophy", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0233", "text": "What distinguishes a serial manipulator from a parallel manipulator?", "label": "comparison", "subject": "Robotics", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0234", "text": "A trekker at 4,000 m starts breathing faster and feels breathless. Why does this happen?", "label": "explanation", "subject": "Physiology", "form": "scenario", "difficulty": "hard", "challenge": true}
+{"id": "te-0235", "text": "Which is better for photographing faint galaxies, a refracting or a reflecting telescope?", "label": "comparison", "subject": "Astronomy", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0236", "text": "Milk left outside on a summer afternoon turns sour within hours. Explain why.", "label": "explanation", "subject": "Nutrition", "form": "scenario", "difficulty": "hard", "challenge": true}
+{"id": "te-0237", "text": "Could you define what a test cross is?", "label": "definition", "subject": "Genetics", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0238", "text": "how do i make a correlation heatmap in seaborn", "label": "application", "subject": "Data Visualization", "form": "how-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0239", "text": "What is the reason behind the success of influencer marketing among teenagers?", "label": "explanation", "subject": "Marketing", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0240", "text": "Compare major and minor scales.", "label": "comparison", "subject": "Music Theory", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0241", "text": "Can a Kalman filter be used to smooth noisy wheel odometry readings on a delivery robot?", "label": "application", "subject": "Robotics", "form": "yes-no", "difficulty": "medium"}
+{"id": "te-0242", "text": "How is the Dravidian temple style different from the Nagara style?", "label": "comparison", "subject": "Architecture", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0243", "text": "Discuss the advantages of steel over reinforced concrete for high-rise buildings.", "label": "comparison", "subject": "Architecture", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0244", "text": "What are the similarities between mulching and cover cropping?", "label": "comparison", "subject": "Agriculture", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0245", "text": "What is meant by the 'glass ceiling'?", "label": "definition", "subject": "Sociology", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0246", "text": "A student freezes in exams even after preparing well. Suggest strategies based on cognitive behavioural therapy.", "label": "application", "subject": "Psychology", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0247", "text": "What is the output if the Cohen-Sutherland algorithm clips the line from (-2, 3) to (5, 3) against the window (0,0)-(4,4)?", "label": "application", "subject": "Computer Graphics", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0248", "text": "What are the trade-offs between LoRaWAN and NB-IoT?", "label": "comparison", "subject": "Internet of Things", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0249", "text": "Do millets have any nutritional edge over rice and wheat?", "label": "comparison", "subject": "Nutrition", "form": "yes-no", "difficulty": "medium"}
+{"id": "te-0250", "text": "Define the Euclidean algorithm and use it to find GCD(84, 36).", "label": "application", "subject": "Discrete Mathematics", "form": "compound", "difficulty": "hard", "challenge": true}
+{"id": "te-0251", "text": "Why does the Rajya Sabha have only a limited role in passing a money bill?", "label": "explanation", "subject": "Law/Constitution", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0252", "text": "Define glycaemic index.", "label": "definition", "subject": "Nutrition", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0253", "text": "When is a stacked bar chart better than a grouped bar chart?", "label": "comparison", "subject": "Data Visualization", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0254", "text": "What do agronomists mean by the term 'kharif crop'?", "label": "definition", "subject": "Agriculture", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0255", "text": "Compare static and dynamic stretching as a warm-up before sprinting.", "label": "comparison", "subject": "Sports Science", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0256", "text": "Name the boundary around a black hole beyond which not even light can escape.", "label": "definition", "subject": "Astronomy", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0257", "text": "A patient's urine flow is 1.5 mL/min, urine inulin is 100 mg/mL and plasma inulin is 1 mg/mL. Find the GFR.", "label": "application", "subject": "Physiology", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0258", "text": "What is an end effector?", "label": "definition", "subject": "Robotics", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0259", "text": "electrophile meaning??", "label": "definition", "subject": "Organic Chemistry", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0260", "text": "What are biofertilisers? How are they better than chemical fertilisers?", "label": "comparison", "subject": "Agriculture", "form": "compound", "difficulty": "medium", "challenge": true}
+{"id": "te-0261", "text": "What is an inverted index?", "label": "definition", "subject": "Information Retrieval", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0262", "text": "Define plyometric training.", "label": "definition", "subject": "Sports Science", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0263", "text": "Terai meaning in geography", "label": "definition", "subject": "Indian Geography", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0264", "text": "Design an IoT-based soil moisture monitoring system for a greenhouse.", "label": "application", "subject": "Internet of Things", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0265", "text": "Contrast aldehydes and ketones in their reactivity towards nucleophiles.", "label": "comparison", "subject": "Organic Chemistry", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0266", "text": "Compare red giants and white dwarfs.", "label": "comparison", "subject": "Astronomy", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0267", "text": "Briefly explain what a non-performing asset is.", "label": "definition", "subject": "Finance", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0268", "text": "How did the printing press change European society?", "label": "explanation", "subject": "World History", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0269", "text": "Why does Chennai get most of it's rain in October and November?", "label": "explanation", "subject": "Indian Geography", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0270", "text": "Compare the American and French Revolutions.", "label": "comparison", "subject": "World History", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0271", "text": "Explain how genotype differs from phenotype.", "label": "comparison", "subject": "Genetics", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0272", "text": "A system retrieves 20 documents, 8 of which are relevant, and the collection has 16 relevant documents in total. Compute precision and recall.", "label": "application", "subject": "Information Retrieval", "form": "scenario", "difficulty": "easy"}
+{"id": "te-0273", "text": "Perihelion?", "label": "definition", "subject": "Astronomy", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0274", "text": "Distinguish between load-bearing and framed structures.", "label": "comparison", "subject": "Architecture", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0275", "text": "Define a sensor node and name any two of its hardware components.", "label": "definition", "subject": "Internet of Things", "form": "compound", "difficulty": "medium"}
+{"id": "te-0276", "text": "Why do bond prices fall when interest rates rise?", "label": "explanation", "subject": "Finance", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0277", "text": "Why does sweating cool the human body on a hot day?", "label": "explanation", "subject": "Medicine/Physiology", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0278", "text": "What are the similarities and differences between a mutual fund and an ETF?", "label": "comparison", "subject": "Finance", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0279", "text": "Is it possible for a citizen to go straight to the High Court if the police refuse to register an FIR? Advise.", "label": "application", "subject": "Law", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0280", "text": "Define a bijective function.", "label": "definition", "subject": "Discrete Mathematics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0281", "text": "Mulching?", "label": "definition", "subject": "Agriculture", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0282", "text": "How does the tanpura create a continuous drone?", "label": "explanation", "subject": "Music Theory", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0283", "text": "Why is the Indian Constitution called a living document?", "label": "explanation", "subject": "Law", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0284", "text": "Describe what historians mean by 'the Enlightenment'.", "label": "definition", "subject": "World History", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0285", "text": "Explain how a comet differs from an asteroid.", "label": "comparison", "subject": "Astronomy", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0286", "text": "Define tidal volume.", "label": "definition", "subject": "Physiology", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0287", "text": "What is the significance of the SA node in the heart?", "label": "explanation", "subject": "Physiology", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0288", "text": "Write an Arduino sketch to read a DHT11 sensor and print the temperature on the serial monitor.", "label": "application", "subject": "Internet of Things", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0289", "text": "Is SLR parsing as powerful as LALR parsing?", "label": "comparison", "subject": "Compiler Design", "form": "yes-no", "difficulty": "medium"}
+{"id": "te-0290", "text": "What was the Renaissance?", "label": "definition", "subject": "World History", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0291", "text": "Define fenestration in architecture.", "label": "definition", "subject": "Architecture", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0292", "text": "A shopkeeper sells you adulterated milk. Which remedies can you seek under the Consumer Protection Act, 2019?", "label": "application", "subject": "Law", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0293", "text": "Describe the structure of a nephron.", "label": "explanation", "subject": "Physiology", "form": "imperative", "difficulty": "medium", "challenge": true}
+{"id": "te-0294", "text": "How does Markovnikov's rule decide where the halogen goes in an addition reaction?", "label": "explanation", "subject": "Organic Chemistry", "form": "how-question", "difficulty": "medium"}
+{"id": "te-0295", "text": "What is the purpose of generating intermediate code?", "label": "explanation", "subject": "Compiler Design", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0296", "text": "Why should pie charts be avoided when there are many categories?", "label": "explanation", "subject": "Data Visualization", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0297", "text": "What is the difference between SN1 and SN2 reactions?", "label": "comparison", "subject": "Organic Chemistry", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0298", "text": "Compare the acidity of phenol and ethanol.", "label": "comparison", "subject": "Organic Chemistry", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0299", "text": "Distinguish between organic farming and zero-budget natural farming.", "label": "comparison", "subject": "Agriculture", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0300", "text": "What is a lexeme? Give an example from a C statement.", "label": "definition", "subject": "Compiler Design", "form": "compound", "difficulty": "medium"}
+{"id": "te-0301", "text": "Does the Moon's gravity really cause ocean tides? Explain how.", "label": "explanation", "subject": "Astronomy", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0302", "text": "How does Zigbee differ from Bluetooth Low Energy?", "label": "comparison", "subject": "Internet of Things", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0303", "text": "How do the Western Ghats cause heavy rainfall on the Konkan coast?", "label": "explanation", "subject": "Indian Geography", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0304", "text": "State Kepler's third law and use it to find the orbital period of Mars, which is 1.52 AU from the Sun.", "label": "application", "subject": "Astronomy", "form": "compound", "difficulty": "medium"}
+{"id": "te-0305", "text": "Explain the term 'racemic mixture'.", "label": "definition", "subject": "Organic Chemistry", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0306", "text": "A footballer keeps pulling his hamstring. What changes would you make to his warm-up routine?", "label": "application", "subject": "Sports Science", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0307", "text": "Calculate the cardiac output if the heart rate is 72 beats per minute and the stroke volume is 70 mL.", "label": "application", "subject": "Medicine", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0308", "text": "What led to the collapse of the Western Roman Empire?", "label": "explanation", "subject": "World History", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0309", "text": "Calculate the coefficient of performance of a refrigerator that removes 300 J from the cold side for every 100 J of work input.", "label": "application", "subject": "Thermodynamics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0310", "text": "What causes the bystander effect?", "label": "explanation", "subject": "Psychology", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0311", "text": "Define aliasing in computer graphics.", "label": "definition", "subject": "Computer Graphics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0312", "text": "How can redshift be used to estimate how far away a galaxy is?", "label": "application", "subject": "Astronomy", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0313", "text": "How does drip irrigation reduce water loss?", "label": "explanation", "subject": "Agriculture", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0314", "text": "What will ₹10,000 grow to in 5 years at 7% compounded annually?", "label": "application", "subject": "Finance", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0315", "text": "How does Carnatic music differ from Hindustani music in its use of gamakas?", "label": "comparison", "subject": "Music Theory", "form": "how-question", "difficulty": "medium"}
+{"id": "te-0316", "text": "In the lab manual the word 'actuator' turns up in every experiment. What is an actuator?", "label": "definition", "subject": "Robotics", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0317", "text": "Describe the Harappan and Vedic civilisations and point out two differences between them.", "label": "comparison", "subject": "World History", "form": "compound", "difficulty": "medium"}
+{"id": "te-0318", "text": "Define codominance with an example.", "label": "definition", "subject": "Genetics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0319", "text": "How does a shift-reduce parser decide when to reduce?", "label": "explanation", "subject": "Compiler Design", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0320", "text": "What is the difference between caste and class?", "label": "comparison", "subject": "Sociology", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0321", "text": "What is cognitive dissonance?", "label": "definition", "subject": "Psychology", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0322", "text": "Explain why anti-aliasing is needed when drawing lines on a raster display.", "label": "explanation", "subject": "Computer Graphics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0323", "text": "Why does haemophilia appear to skip generations in some families?", "label": "explanation", "subject": "Genetics", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0324", "text": "Explain how the circle of fifths organises key signatures.", "label": "explanation", "subject": "Music Theory", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0325", "text": "Which produces more ATP per glucose molecule, aerobic or anaerobic respiration, and why?", "label": "comparison", "subject": "Physiology", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0326", "text": "One mole of an ideal gas expands isothermally from 2 L to 8 L at 300 K. Find the work done.", "label": "application", "subject": "Thermodynamics", "form": "scenario", "difficulty": "easy"}
+{"id": "te-0327", "text": "Elaborate on the features that make Indo-Saracenic buildings distinctive.", "label": "explanation", "subject": "Architecture", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0328", "text": "What is a Carnot cycle? Calculate its efficiency between 600 K and 300 K.", "label": "application", "subject": "Thermodynamics", "form": "compound", "difficulty": "medium"}
+{"id": "te-0329", "text": "What is VO2 max?", "label": "definition", "subject": "Sports Science", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0330", "text": "Is the President of India more powerful than a state Governor? Justify your answer.", "label": "comparison", "subject": "Law", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0331", "text": "Justify why the right to property was removed from the list of fundamental rights.", "label": "explanation", "subject": "Law", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0332", "text": "Define psychographic segmentation.", "label": "definition", "subject": "Marketing", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0333", "text": "How could historians use tree-ring dating to find the age of an old wooden temple?", "label": "application", "subject": "World History", "form": "how-question", "difficulty": "medium"}
+{"id": "te-0334", "text": "How is short-term memory different from working memory?", "label": "comparison", "subject": "Psychology", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0335", "text": "Diffrentiate between isothermal and adiabatic processes.", "label": "comparison", "subject": "Thermodynamics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0336", "text": "Explain how you would segment the market for an electric scooter in tier-2 cities.", "label": "application", "subject": "Marketing", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0337", "text": "Distinguish between dominant and recessive alleles.", "label": "comparison", "subject": "Genetics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0338", "text": "Illustrate the working of the scan-line polygon fill algorithm.", "label": "explanation", "subject": "Computer Graphics", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0339", "text": "Explain the role of a gateway in an IoT architecture.", "label": "explanation", "subject": "Internet of Things", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0340", "text": "Describe how you would design a ramp for wheelchair access to an entrance 60 cm above the ground.", "label": "application", "subject": "Architecture", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0341", "text": "Compare a graph and a tree.", "label": "comparison", "subject": "Discrete Mathematics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0342", "text": "How many ways can a committee of 3 be chosen from 10 students?", "label": "application", "subject": "Discrete Mathematics", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0343", "text": "kwashiorkor meaning pls", "label": "definition", "subject": "Nutrition", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0344", "text": "Explain how a teacher could use spaced repetition to help students remember vocabulary.", "label": "application", "subject": "Psychology", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0345", "text": "Define fundamental duties under the Indian Constitution.", "label": "definition", "subject": "Law", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0346", "text": "What is the role of pre-attentive attributes in reading a chart quickly?", "label": "explanation", "subject": "Data Visualization", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0347", "text": "What is the difference between a raga and a Western scale?", "label": "comparison", "subject": "Music Theory", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0348", "text": "Describe the structure of an inverted index and build one for the sentences 'rain in Spain' and 'Spain is sunny'.", "label": "application", "subject": "Information Retrieval", "form": "compound", "difficulty": "medium"}
+{"id": "te-0349", "text": "Write pseudocode for a line-following robot that uses two IR sensors.", "label": "application", "subject": "Robotics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0350", "text": "Name the reaction in which an alkene adds hydrogen over a nickel catalyst.", "label": "definition", "subject": "Organic Chemistry", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0351", "text": "Eliminate left recursion from the grammar A -> Aa | b.", "label": "application", "subject": "Compiler Design", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0352", "text": "List the pros and cons of a vegan diet over a lacto-vegetarian diet.", "label": "comparison", "subject": "Nutrition", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0353", "text": "Construct FIRST and FOLLOW sets for the grammar E -> TE', E' -> +TE' | ε, T -> id.", "label": "application", "subject": "Compiler Design", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0354", "text": "Compute the tf-idf weight of a term that occurs 3 times in a document and appears in 10 out of 1,000 documents.", "label": "application", "subject": "Information Retrieval", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0355", "text": "Was the Treaty of Versailles harsher than the settlement at the Congress of Vienna?", "label": "comparison", "subject": "World History", "form": "yes-no", "difficulty": "medium"}
+{"id": "te-0356", "text": "Why do muscles feel sore a day or two after a heavy workout?", "label": "explanation", "subject": "Sports Science", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0357", "text": "Define systole and diastole, and state how they differ in what the heart is doing.", "label": "comparison", "subject": "Physiology", "form": "compound", "difficulty": "hard", "challenge": true}
+{"id": "te-0358", "text": "What happens inside a smart meter between measuring power use and the reading showing up on the utility's server?", "label": "explanation", "subject": "Internet of Things", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0359", "text": "Is melody more important than rhythm in a film song?", "label": "comparison", "subject": "Music Theory", "form": "yes-no", "difficulty": "medium"}
+{"id": "te-0360", "text": "What is the difference between marketing and selling?", "label": "comparison", "subject": "Marketing", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0361", "text": "What is the BMR of a 30-year-old man who weighs 70 kg and is 175 cm tall, using the Mifflin-St Jeor equation?", "label": "application", "subject": "Nutrition", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0362", "text": "Distinguish between a relation and a function, with examples.", "label": "comparison", "subject": "Discrete Mathematics", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0363", "text": "What is meant by a 'complete protein'?", "label": "definition", "subject": "Nutrition", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0364", "text": "Why do people go along with a group even when the group is clearly wrong?", "label": "explanation", "subject": "Psychology", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0365", "text": "Transpose the melody C-E-G-C up a perfect fourth.", "label": "application", "subject": "Music Theory", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0366", "text": "Can ESP32 boards be used to build a low-cost air quality monitor for a classroom?", "label": "application", "subject": "Internet of Things", "form": "yes-no", "difficulty": "medium"}
+{"id": "te-0367", "text": "Is there a reason we remember the first and last items in a list better than the middle ones?", "label": "explanation", "subject": "Psychology", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0368", "text": "Explain why crash diets often lead to weight regain.", "label": "explanation", "subject": "Nutrition", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0369", "text": "Why does the principle of mathematical induction work?", "label": "explanation", "subject": "Discrete Mathematics", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0370", "text": "Differentiate between classical and operant conditioning.", "label": "comparison", "subject": "Psychology", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0371", "text": "What is the entropy change when 1 kg of ice melts at 0 °C? Take latent heat as 334 kJ/kg.", "label": "application", "subject": "Thermodynamics", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0372", "text": "In what ways are primary groups similar to secondary groups?", "label": "comparison", "subject": "Sociology", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0373", "text": "How does price skimming work?", "label": "explanation", "subject": "Marketing", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0374", "text": "Explain how query expansion improves recall.", "label": "explanation", "subject": "Information Retrieval", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0375", "text": "Differentiate between equity and debt financing.", "label": "comparison", "subject": "Finance", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0376", "text": "Ravi was arrested and not told the grounds of his arrest. Which fundamental right is violated, and what remedy can he seek?", "label": "application", "subject": "Law", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0377", "text": "Differentiate between aerobic and anaerobic exercise.", "label": "comparison", "subject": "Sports Science", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0378", "text": "Sparkline?", "label": "definition", "subject": "Data Visualization", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0379", "text": "Which coast gets more rain during the south-west monsoon, Konkan or Coromandel, and why?", "label": "comparison", "subject": "Indian Geography", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0380", "text": "If one DNA strand reads 5'-ATGCCTA-3', what is the sequence of the complementary strand?", "label": "application", "subject": "Genetics", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0381", "text": "How does a single-pass compiler differ from a multi-pass compiler?", "label": "comparison", "subject": "Compiler Design", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0382", "text": "What is meant by a thaat in Hindustani music?", "label": "definition", "subject": "Music Theory", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0383", "text": "Plan a balanced one-day diet for a pregnant woman with iron deficiency.", "label": "application", "subject": "Nutrition", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0384", "text": "Compare MQTT and CoAP.", "label": "comparison", "subject": "Internet of Things", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0385", "text": "Give the meaning of guerrilla marketing.", "label": "definition", "subject": "Marketing", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0386", "text": "Explain why the entropy of an isolated system never decreases.", "label": "explanation", "subject": "Thermodynamics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0387", "text": "What name is given to the pre-monsoon showers in Karnataka that help coffee plants flower?", "label": "definition", "subject": "Indian Geography", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0388", "text": "Is BM25 better than plain tf-idf for ranking documents?", "label": "comparison", "subject": "Information Retrieval", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0389", "text": "Rotate the point (4, 2) by 90 degrees anticlockwise about the origin and give the new coordinates.", "label": "application", "subject": "Computer Graphics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0390", "text": "Compare the Otto cycle and the Diesel cycle.", "label": "comparison", "subject": "Thermodynamics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0391", "text": "What is the full form of EBITDA?", "label": "definition", "subject": "Finance", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0392", "text": "What was the Magna Carta? Mention the year in which it was sealed.", "label": "definition", "subject": "World History", "form": "compound", "difficulty": "medium"}
+{"id": "te-0393", "text": "Draft an outline of a PIL against illegal sand mining in a river.", "label": "application", "subject": "Law", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0394", "text": "Explain how ray tracing differs from rasterization in handling reflections.", "label": "comparison", "subject": "Computer Graphics", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0395", "text": "Explain the principle behind passive solar design.", "label": "explanation", "subject": "Architecture", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0396", "text": "What is the difference between a permutation and a combination?", "label": "comparison", "subject": "Discrete Mathematics", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0397", "text": "What is an IoT gateway?", "label": "definition", "subject": "Internet of Things", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0398", "text": "Compare hydraulic and electric actuators used in industrial robots.", "label": "comparison", "subject": "Robotics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0399", "text": "Name the phase of a compiler that groups characters of the source program into tokens.", "label": "definition", "subject": "Compiler Design", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0400", "text": "A company wants to set up a cotton textile mill. Suggest a suitable location in India and justify your choice.", "label": "application", "subject": "Indian Geography", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0401", "text": "How does altitude training improve endurance?", "label": "explanation", "subject": "Sports Science", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0402", "text": "What do you mean by homogeneous coordinates?", "label": "definition", "subject": "Computer Graphics", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0403", "text": "Compare Gouraud shading with Phong shading.", "label": "comparison", "subject": "Computer Graphics", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0404", "text": "Define quorum and state the quorum required to hold a sitting of the Lok Sabha.", "label": "definition", "subject": "Law", "form": "compound", "difficulty": "medium"}
+{"id": "te-0405", "text": "Explain why excessive use of urea damages soil health over the years.", "label": "explanation", "subject": "Agriculture", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0406", "text": "Define apparent magnitude.", "label": "definition", "subject": "Astronomy", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0407", "text": "What was the impact of the Industrial Revolution on child labour?", "label": "explanation", "subject": "World History", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0408", "text": "Define heat and work and bring out the differences between them.", "label": "comparison", "subject": "Thermodynamics", "form": "compound", "difficulty": "hard", "challenge": true}
+{"id": "te-0409", "text": "Are proof by contradiction and proof by contrapositive the same thing?", "label": "comparison", "subject": "Discrete Mathematics", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0410", "text": "Your music teacher says the piece is written in 'common time'. What does she mean?", "label": "definition", "subject": "Music Theory", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0411", "text": "What would a Stoic advise a student who has just failed an important exam?", "label": "application", "subject": "Philosophy", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0412", "text": "Bar chart vs histogram?", "label": "comparison", "subject": "Data Visualization", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0413", "text": "Compare scatter plots and line charts for showing trends over time.", "label": "comparison", "subject": "Data Visualization", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0414", "text": "Describe the process of vermicomposting.", "label": "explanation", "subject": "Agriculture", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0415", "text": "whats a digital twin", "label": "definition", "subject": "Internet of Things", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0416", "text": "Compare LL and LR parsers.", "label": "comparison", "subject": "Compiler Design", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0417", "text": "What do we call the interval between one note and the next note of the same name, eight steps higher?", "label": "definition", "subject": "Music Theory", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0418", "text": "Why does idf reduce the weight of very common words?", "label": "explanation", "subject": "Information Retrieval", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0419", "text": "Is edge computing better than cloud computing for real-time IoT applications?", "label": "comparison", "subject": "Internet of Things", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0420", "text": "What is a unique selling proposition?", "label": "definition", "subject": "Marketing", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0421", "text": "What is a synapse? Describe how a nerve impulse crosses it.", "label": "explanation", "subject": "Physiology", "form": "compound", "difficulty": "medium"}
+{"id": "te-0422", "text": "What is the term for the body's ability to keep exercising for a long time without tiring?", "label": "definition", "subject": "Sports Science", "form": "wh-question", "difficulty": "medium"}
+{"id": "te-0423", "text": "Explain the purpose of using a logarithmic scale on the y-axis.", "label": "explanation", "subject": "Data Visualization", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0424", "text": "Is hybrid seed better than traditional desi seed for a small farmer?", "label": "comparison", "subject": "Agriculture", "form": "yes-no", "difficulty": "hard", "challenge": true}
+{"id": "te-0425", "text": "Discuss the meaning of 'vernacular architecture'.", "label": "definition", "subject": "Architecture", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0426", "text": "Do you know what the term 'cultural lag' means?", "label": "definition", "subject": "Sociology", "form": "yes-no", "difficulty": "medium"}
+{"id": "te-0427", "text": "How do you define recall for a search engine?", "label": "definition", "subject": "Information Retrieval", "form": "how-question", "difficulty": "medium", "challenge": true}
+{"id": "te-0428", "text": "What is the difference between saturated and unsaturated fats?", "label": "comparison", "subject": "Nutrition", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0429", "text": "Define syncopation in music.", "label": "definition", "subject": "Music Theory", "form": "imperative", "difficulty": "easy"}
+{"id": "te-0430", "text": "How does a heat pump differ from a refrigerator?", "label": "comparison", "subject": "Thermodynamics", "form": "how-question", "difficulty": "easy"}
+{"id": "te-0431", "text": "Why can't a graph with more than two odd-degree vertices have an Euler path?", "label": "explanation", "subject": "Discrete Mathematics", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0432", "text": "What does the term 'brand equity' mean?", "label": "definition", "subject": "Marketing", "form": "wh-question", "difficulty": "easy"}
+{"id": "te-0433", "text": "Should a 25-year-old prefer SIPs over fixed deposits? Compare the two.", "label": "comparison", "subject": "Finance", "form": "compound", "difficulty": "medium"}
+{"id": "te-0434", "text": "Suppose you were an adviser to Louis XVI in 1788. What reforms would you propose to prevent a revolution?", "label": "application", "subject": "World History", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0435", "text": "A coach tells her runners to stay in their 'aerobic zone'. What is meant by aerobic zone here?", "label": "definition", "subject": "Sports Science", "form": "scenario", "difficulty": "medium"}
+{"id": "te-0436", "text": "Is a light-year a unit of time? What exactly does it measure?", "label": "definition", "subject": "Astronomy", "form": "compound", "difficulty": "hard", "challenge": true}
+{"id": "te-0437", "text": "Describe how you would design a rainwater harvesting system for a 5-acre farm in a drought-prone district.", "label": "application", "subject": "Agriculture", "form": "imperative", "difficulty": "hard", "challenge": true}
+{"id": "te-0438", "text": "Discuss the significance of the Treaty of Versailles in the rise of Nazism.", "label": "explanation", "subject": "World History", "form": "imperative", "difficulty": "medium"}
+{"id": "te-0439", "text": "Entropy?", "label": "definition", "subject": "Thermodynamics", "form": "wh-question", "difficulty": "hard", "challenge": true}
+{"id": "te-0440", "text": "Explian the role of SEBI in protecting small investors.", "label": "explanation", "subject": "Finance", "form": "imperative", "difficulty": "medium"}

@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "created": "2026-12-05T10:10:42+00:00",
+    "test_file": "data/test.jsonl",
+    "train_file": "data/train.jsonl",
+    "similarity": "max lower-cased token-set Jaccard ([a-z0-9]+ tokens) of each test item vs all train items",
+    "threshold": 0.7
+  },
+  "n_test": 440,
+  "n_train": 1428,
+  "max_similarity_histogram": {
+    "0.0-0.1": 5,
+    "0.1-0.2": 63,
+    "0.2-0.3": 176,
+    "0.3-0.4": 104,
+    "0.4-0.5": 47,
+    "0.5-0.6": 30,
+    "0.6-0.7": 15,
+    "0.7-0.8": 0,
+    "0.8-0.9": 0,
+    "0.9-1.0": 0
+  },
+  "max_similarity_stats": {
+    "mean": 0.3037,
+    "median": 0.2829,
+    "p90": 0.5,
+    "p99": 0.6364,
+    "max": 0.6875
+  },
+  "n_at_or_above_threshold": 0,
+  "n_at_or_above": {
+    "0.5": 45,
+    "0.6": 15,
+    "0.7": 0,
+    "0.8": 0,
+    "0.9": 0
+  },
+  "flagged_items": [],
+  "removed_items": [],
+  "n_removed_and_replaced": 0,
+  "closest_pairs": [
+    {
+      "test_id": "te-0342",
+      "test_text": "How many ways can a committee of 3 be chosen from 10 students?",
+      "test_label": "application",
+      "train_id": "tr-0734",
+      "train_text": "In how many ways can a committee of 3 be chosen from 8 people?",
+      "train_label": "application",
+      "jaccard": 0.6875
+    },
+    {
+      "test_id": "te-0318",
+      "test_text": "Define codominance with an example.",
+      "test_label": "definition",
+      "train_id": "tr-1054",
+      "train_text": "Define stemming with an example.",
+      "train_label": "definition",
+      "jaccard": 0.6667
+    },
+    {
+      "test_id": "te-0206",
+      "test_text": "What is the difference between a meteor and a meteorite?",
+      "test_label": "comparison",
+      "train_id": "tr-0144",
+      "train_text": "What is the difference between a population and a sample?",
+      "train_label": "comparison",
+      "jaccard": 0.6364
+    },
+    {
+      "test_id": "te-0396",
+      "test_text": "What is the difference between a permutation and a combination?",
+      "test_label": "comparison",
+      "train_id": "tr-0144",
+      "train_text": "What is the difference between a population and a sample?",
+      "train_label": "comparison",
+      "jaccard": 0.6364
+    },
+    {
+      "test_id": "te-0440",
+      "test_text": "Explian the role of SEBI in protecting small investors.",
+      "test_label": "explanation",
+      "train_id": "tr-1053",
+      "train_text": "Discuss the role of SEBI in protecting the interests of investors.",
+      "train_label": "explanation",
+      "jaccard": 0.6364
+    },
+    {
+      "test_id": "te-0293",
+      "test_text": "Describe the structure of a nephron.",
+      "test_label": "explanation",
+      "train_id": "tr-0901",
+      "train_text": "Describe the structure of a flexible pavement.",
+      "train_label": "explanation",
+      "jaccard": 0.625
+    },
+    {
+      "test_id": "te-0363",
+      "test_text": "What is meant by a 'complete protein'?",
+      "test_label": "definition",
+      "train_id": "tr-0067",
+      "train_text": "What is meant by a hyperparameter?",
+      "train_label": "definition",
+      "jaccard": 0.625
+    },
+    {
+      "test_id": "te-0013",
+      "test_text": "Explain what is meant by an ambiguous grammar.",
+      "test_label": "definition",
+      "train_id": "tr-0938",
+      "train_text": "Explain what is meant by an ecological footprint.",
+      "train_label": "definition",
+      "jaccard": 0.6
+    },
+    {
+      "test_id": "te-0103",
+      "test_text": "What is a doab?",
+      "test_label": "definition",
+      "train_id": "tr-0022",
+      "train_text": "What is a catalyst?",
+      "train_label": "definition",
+      "jaccard": 0.6
+    },
+    {
+      "test_id": "te-0174",
+      "test_text": "What is the significance of the Hardy-Weinberg principle?",
+      "test_label": "explanation",
+      "train_id": "tr-0119",
+      "train_text": "What is the significance of the principle of least privilege?",
+      "train_label": "explanation",
+      "jaccard": 0.6
+    },
+    {
+      "test_id": "te-0195",
+      "test_text": "Define the term mercantilism.",
+      "test_label": "definition",
+      "train_id": "tr-0363",
+      "train_text": "Define the term sonnet.",
+      "train_label": "definition",
+      "jaccard": 0.6
+    },
+    {
+      "test_id": "te-0217",
+      "test_text": "What is the difference between precision and recall?",
+      "test_label": "comparison",
+      "train_id": "tr-0512",
+      "train_text": "What is the difference between mass and weight?",
+      "train_label": "comparison",
+      "jaccard": 0.6
+    },
+    {
+      "test_id": "te-0280",
+      "test_text": "Define a bijective function.",
+      "test_label": "definition",
+      "train_id": "tr-0473",
+      "train_text": "Define a continuous function",
+      "train_label": "definition",
+      "jaccard": 0.6
+    },
+    {
+      "test_id": "te-0320",
+      "test_text": "What is the difference between caste and class?",
+      "test_label": "comparison",
+      "train_id": "tr-0512",
+      "train_text": "What is the difference between mass and weight?",
+      "train_label": "comparison",
+      "jaccard": 0.6
+    },
+    {
+      "test_id": "te-0360",
+      "test_text": "What is the difference between marketing and selling?",
+      "test_label": "comparison",
+      "train_id": "tr-0512",
+      "train_text": "What is the difference between mass and weight?",
+      "train_label": "comparison",
+      "jaccard": 0.6
+    }
+  ]
+}
