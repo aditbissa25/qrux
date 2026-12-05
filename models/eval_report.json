@@ -1,10 +1,10 @@
 {
  "meta": {
-  "created": "2026-12-05T16:30:03+0530",
+  "created": "2026-12-05T16:35:10+0530",
   "test_file": "data/test.jsonl",
   "n_test": 440,
   "n_train": 1428,
-  "seconds": 25.3,
+  "seconds": 25.1,
   "C": 10.0
  },
  "test": {

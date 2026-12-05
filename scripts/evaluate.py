@@ -313,7 +313,8 @@ def figures(rep, train, test):
     ax.barh(y - 0.18, f1s, 0.36, color="#9DB7D5", label="macro-F1")
     for i, v in enumerate(accs):
         ax.text(v + 0.01, i + 0.18, f"{v:.3f}", va="center", fontsize=8)
-    ax.set_yticks(y, names); ax.set_xlim(0, 1.08); ax.invert_yaxis(); ax.legend(frameon=False, loc="lower right")
+    ax.set_yticks(y, names); ax.set_xlim(0, 1.1); ax.invert_yaxis()
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=2)
     ax.set_title("Baselines vs Qrux (held-out test set)")
     fig.savefig(os.path.join(FIG, "baselines.png")); plt.close(fig)
 
@@ -325,7 +326,10 @@ def figures(rep, train, test):
     ax.plot(range(len(ab)), [a["macro_f1"] for a in ab], "s--", color="#C0603A", label="macro-F1")
     for i, a in enumerate(ab):
         ax.text(i, a["accuracy"] + 0.004, f"{a['accuracy']:.3f}", ha="center", fontsize=8)
-    ax.set_xticks(range(len(ab)), names); ax.legend(frameon=False); ax.set_ylabel("score")
+    lo = min(min(a["accuracy"], a["macro_f1"]) for a in ab)
+    hi = max(max(a["accuracy"], a["macro_f1"]) for a in ab)
+    ax.set_ylim(lo - 0.01, hi + 0.012)
+    ax.set_xticks(range(len(ab)), names); ax.legend(frameon=False, loc="lower right"); ax.set_ylabel("score")
     ax.set_title("Cumulative feature-group ablation (test)")
     fig.savefig(os.path.join(FIG, "ablation.png")); plt.close(fig)
 
