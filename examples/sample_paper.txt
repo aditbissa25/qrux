@@ -1,0 +1,18 @@
+RAMAIAH INSTITUTE OF TECHNOLOGY
+Course: Computer Networks            Max marks: 50        Time: 90 minutes
+Answer all questions.
+
+PART A
+1. Define a protocol data unit.                                      (2 marks)
+2. What is meant by bandwidth-delay product?                         (2 marks)
+3. Explain how the sliding window protocol provides flow control.   (5 marks)
+4. Why does TCP use a three-way handshake to open a connection?     (5 marks)
+
+PART B
+5. (a) Differentiate between circuit switching and packet switching. (6 marks)
+   (b) Compare IPv4 and IPv6 addressing.                             (6 marks)
+6. A network has a bandwidth of 10 Mbps and a round-trip time of 40 ms.
+   Calculate the bandwidth-delay product and the minimum window size.    (6 marks)
+7. Design a subnetting scheme for 192.168.10.0/24 that supports four departments
+   of 50 hosts each.                                                  (8 marks)
+8. Define congestion. Explain how TCP slow start reacts to it.       (10 marks)

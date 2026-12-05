@@ -1,0 +1,31 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=11, bgcolor="white", nodesep=0.35, ranksep=0.5, pad=0.3, dpi=220];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, color="#5B6B7F", fillcolor="#F4F6F8", penwidth=1.1];
+  edge  [color="#5B6B7F", arrowsize=0.7, fontname="Helvetica", fontsize=8];
+
+  subgraph cluster_data { label="Data"; style="rounded,dashed"; color="#9AA5B1"; fontcolor="#3A4A5C";
+    ud   [label="UD English\nEWT + GUM treebanks"];
+    qs   [label="Question corpus\n1,428 train · 440 test"];
+    gram [label="Question grammar\n(question.cfg)"];
+  }
+  subgraph cluster_engine { label="Python NLP engine (qrux_nlp)"; style="rounded"; color="#3A6EA5"; fontcolor="#3A6EA5";
+    tok  [label="Tokenizer\nregex rules + offsets"];
+    tag  [label="POS tagger\naveraged perceptron"];
+    lem  [label="Lemmatizer\nexceptions + suffix rules"];
+    dep  [label="Dependency parser\narc-hybrid, perceptron"];
+    cfg  [label="Earley chart parser\nquestion CFG frames"];
+    feat [label="Feature extraction\nlexical · POS · dependency\nCFG · cue lexicon"];
+    clf  [label="Softmax classifier\n(L-BFGS, 5-fold CV)", fillcolor="#E3ECF6"];
+    apps [label="Clauses · concepts · audit\nShift · Blueprint · Teach"];
+  }
+  subgraph cluster_out { label="Interfaces"; style="rounded,dashed"; color="#9AA5B1"; fontcolor="#3A4A5C";
+    cli [label="CLI\n(cli.py)"];
+    api [label="Flask REST API\n(server.py / Vercel)"];
+    web [label="React web app\n(9 views)"];
+  }
+  ud -> tag [label="train"]; ud -> lem [label="train"]; ud -> dep [label="train"];
+  qs -> clf [label="train / eval"]; gram -> cfg;
+  tok -> tag -> lem -> dep -> cfg -> feat -> clf -> apps;
+  dep -> feat;
+  apps -> cli; apps -> api -> web;
+}
