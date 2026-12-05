@@ -133,7 +133,8 @@ def audit_paper(engine, raw, target_mix=None):
                                       % (num, order[0], 100 * p["probs"][order[0]], order[1],
                                          100 * p["probs"][order[1]], p["margin"], engine.margin_threshold)})
         instr = engine.instruction_words
-        has_task = any(t["text"].lower() in instr or t["xpos"] in ("WP", "WDT", "WRB") for t in a["tokens"])
+        has_task = a["cfg"]["matched"] or any(t["text"].lower() in instr or t["xpos"] in ("WP", "WDT", "WRB")
+                                              for t in a["tokens"])
         ncont = len([t for t in content_tokens(a["tokens"]) if t["text"].lower() not in instr])
         if ncont <= VAGUE_MAX_CONTENT and not has_task:
             issues.append({"index": k, "type": "vague",

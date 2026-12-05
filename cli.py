@@ -161,7 +161,9 @@ def main():
         t = time.perf_counter()
         m = eng.evaluate(items)
         rule(f"Held-out evaluation · {len(items)} questions · {time.perf_counter() - t:.1f}s")
-        print(f"  accuracy {c('1', f'{m['accuracy'] * 100:.2f}%')}   macro-F1 {c('1', f'{m['macro_f1']:.4f}')}\n")
+        acc_s = "%.2f%%" % (m["accuracy"] * 100)
+        f1_s = "%.4f" % m["macro_f1"]
+        print(f"  accuracy {c('1', acc_s)}   macro-F1 {c('1', f1_s)}\n")
         print(c("2", f"  {'':<13}{'precision':>10}{'recall':>9}{'F1':>8}{'n':>6}"))
         for l in LABELS:
             pc = m["per_class"][l]
@@ -180,7 +182,8 @@ def main():
         rule(f"Paper audit · {len(r['items'])} questions")
         for it in r["items"]:
             p = it["analysis"]["prediction"]
-            print(f"  Q{it['number']:<6} {c(LCOL[p['label']], f'{p['label']:<12}')} {p['confidence']:.2f}  {it['text'][:70]}")
+            lab_s = "%-12s" % p["label"]
+            print(f"  Q{it['number']:<6} {c(LCOL[p['label']], lab_s)} {p['confidence']:.2f}  {it['text'][:70]}")
         print()
         for l in LABELS:
             print(f"  {l:<12} {bar(r['mix'][l], 20)} {r['mix'][l] * 100:5.1f}%   target {r['target'][l] * 100:5.1f}%")

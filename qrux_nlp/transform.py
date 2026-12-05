@@ -107,7 +107,7 @@ def transform(engine, text, target, max_candidates=12):
         p = a["prediction"]
         out.append({"question": q, "predicted": p["label"], "probs": p["probs"],
                     "verified": p["label"] == target, "template": tpl["t"],
-                    "support": tpl.get("count", 0)})
+                    "support": tpl.get("count", 0), "source": tpl.get("source", "corpus")})
     out.sort(key=lambda c: (0 if c["verified"] else 1, -c["probs"][target], c["question"]))
     return {
         "source": text,

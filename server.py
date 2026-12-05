@@ -49,6 +49,7 @@ _lock = threading.RLock()
 _ctx_cache = OrderedDict()   # context hash -> (cfg or None, model or None)
 _datasets = None
 _reports = {}
+_coverage_cache = OrderedDict()   # (grammar hash, split) -> coverage result
 
 # ------------------------------------------------------------------ logging --
 COLOR = sys.stdout.isatty() or os.environ.get("FORCE_COLOR") == "1"
@@ -286,9 +287,29 @@ def grammar_compile():
     return jsonify(res)
 
 
+def _coverage(split, grammar=None):
+    eng = engine()
+    g = grammar if grammar is not None else eng.default_grammar
+    key = (hashlib.sha1(g.encode()).hexdigest(), split)
+    if key in _coverage_cache:
+        return _coverage_cache[key], True
+    with using({"grammar": grammar} if grammar is not None else None) as e:
+        r = e.grammar_coverage(datasets()[split])
+    _coverage_cache[key] = r
+    if len(_coverage_cache) > 32:
+        _coverage_cache.popitem(last=False)
+    return r, False
+
+
 @app.post("/api/grammar/coverage")
 def grammar_coverage():
     b = body()
+    split = b.get("split") or (b.get("items") or {}).get("split")
+    if split in ("train", "test"):
+        r, cached = _coverage(split, (b.get("ctx") or {}).get("grammar"))
+        print(f"  {c('2', 'grammar')} coverage on {split}: {r['coverage']:.1%}, precision {r['precision']:.1%}"
+              f"{' (cached)' if cached else ''}", flush=True)
+        return jsonify(r)
     with using(b.get("ctx")) as eng:
         r = eng.grammar_coverage(items_from(b))
     print(f"  {c('2', 'grammar')} coverage {r['coverage']:.1%} precision {r['precision']:.1%} on {r['total']} questions", flush=True)
@@ -346,6 +367,14 @@ def main():
     ap.add_argument("--port", type=int, default=int(os.environ.get("PORT", 5000)))
     args = ap.parse_args()
     engine()
+
+    def warm_up():
+        t = time.perf_counter()
+        for split in ("test", "train"):
+            _coverage(split)
+        print(c("2", f"[qrux] warm-up done: {sum(len(v) for v in datasets().values())} questions parsed "
+                     f"in {time.perf_counter() - t:.1f}s"), flush=True)
+    threading.Thread(target=warm_up, daemon=True).start()
     print(c("1", f"[qrux] serving on http://{args.host}:{args.port}  (web app {'found' if os.path.isdir(DIST) else 'not built'})"), flush=True)
     app.run(host=args.host, port=args.port, debug=False, threaded=True)
 
